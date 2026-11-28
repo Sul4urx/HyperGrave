@@ -139,82 +139,104 @@ tellraw @s [\
 tellraw @s [\
   {\
     "translate": "hygrave.config.grave_generation_requirements.with_item.gamemodes",\
-    "fallback": "    Game Modes: ",\
+    "fallback": "    Game Modes ",\
     "hover_event": {\
       "action":"show_text",\
       "value": {\
         "translate": "hygrave.config_description.grave_generation_requirements.with_item.gamemodes",\
-        "fallback": "§a⬛ §7→§r Players in that game mode can generate a grave with items (if other requirements are also met).\n§c⬛ §7→§r Players in that game mode cannot generate a grave with items.\n\n§bS §7→§r Survival\n§bA §7→§r Adventure\n§bC §7→§r Creative\n\n§cS§7, §cA§7, §cC §7→§r Essentially disables generating the grave for players with items.\n\n§8Default: §aS§8, §aA§8, §cC"\
+        "fallback": "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating the grave for players with items."\
       }\
     }\
+  }\
+]
+
+##>>> Survival
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.with_item.gamemodes.survival",\
+    "fallback": "      Survival: "\
   },\
   {\
-    "translate": "§7[%s§7|%s§7|%s§7]",\
+    "translate": "§7[%s§7]",\
     "with": [\
       {\
-        "translate": "%s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.survival",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.with_item.gamemodes.survival",\
-            "fallback": "Click to toggle the config's value for survival game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'survival'}"\
-        }\
-      },\
-      {\
-        "translate": " %s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.adventure",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.with_item.gamemodes.adventure",\
-            "fallback": "Click to toggle the config's value for adventure game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'adventure'}"\
-        }\
-      },\
-      {\
-        "translate": " %s",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.creative",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.with_item.gamemodes.creative",\
-            "fallback": "Click to toggle the config's value for creative game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'creative'}"\
-        }\
+        "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.survival",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
       }\
-    ]\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for survival game mode.\n§8Default: ✔"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'survival'}"\
+    }\
+  }\
+]
+
+##>>> Adventure
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.with_item.gamemodes.adventure",\
+    "fallback": "      Adventure: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.adventure",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for adventure game mode.\n§8Default: ✔"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'adventure'}"\
+    }\
+  }\
+]
+
+##>>> Creative
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.with_item.gamemodes.creative",\
+    "fallback": "      Creative: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_generation_requirements.with_item.gamemodes.creative",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for creative game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/with_item/gamemodes {gamemode:'creative'}"\
+    }\
   }\
 ]
 
@@ -274,82 +296,104 @@ tellraw @s [\
 tellraw @s [\
   {\
     "translate": "hygrave.config.grave_generation_requirements.no_item.gamemodes",\
-    "fallback": "    Game Modes: ",\
+    "fallback": "    Game Modes ",\
     "hover_event": {\
       "action":"show_text",\
       "value": {\
         "translate": "hygrave.config_description.grave_generation_requirements.no_item.gamemodes",\
-        "fallback": "§a⬛ §7→§r Players in that game mode can generate a grave without having any items (if other requirements are also met).\n§c⬛ §7→§r Players in that game mode cannot generate a grave without items.\n\n§bS §7→§r Survival\n§bA §7→§r Adventure\n§bC §7→§r Creative\n\n§cS§7, §cA§7, §cC §7→§r Essentially disables generating the grave for players with items.\n\n§8Default: §aS§8, §aA§8, §cC"\
+        "fallback": "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating the grave for players without items."\
       }\
     }\
+  }\
+]
+
+##>>> Survival
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.no_item.gamemodes.survival",\
+    "fallback": "      Survival: "\
   },\
   {\
-    "translate": "§7[%s§7|%s§7|%s§7]",\
+    "translate": "§7[%s§7]",\
     "with": [\
       {\
-        "translate": "%s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.survival",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.no_item.gamemodes.survival",\
-            "fallback": "Click to toggle the config's value for survival game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'survival'}"\
-        }\
-      },\
-      {\
-        "translate": " %s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.adventure",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.no_item.gamemodes.adventure",\
-            "fallback": "Click to toggle the config's value for adventure game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'adventure'}"\
-        }\
-      },\
-      {\
-        "translate": " %s",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.creative",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_generation_requirements.no_item.gamemodes.creative",\
-            "fallback": "Click to toggle the config's value for creative game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'creative'}"\
-        }\
+        "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.survival",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
       }\
-    ]\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for survival game mode.\n§8Default: ✔"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'survival'}"\
+    }\
+  }\
+]
+
+##>>> Adventure
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.no_item.gamemodes.adventure",\
+    "fallback": "      Adventure: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.adventure",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for adventure game mode.\n§8Default: ✔"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'adventure'}"\
+    }\
+  }\
+]
+
+##>>> Creative
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_generation_requirements.no_item.gamemodes.creative",\
+    "fallback": "      Creative: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_generation_requirements.no_item.gamemodes.creative",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for creative game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_generation_requirements/no_item/gamemodes {gamemode:'creative'}"\
+    }\
   }\
 ]
 

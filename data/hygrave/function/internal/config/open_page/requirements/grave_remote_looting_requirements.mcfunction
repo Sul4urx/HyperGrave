@@ -176,82 +176,104 @@ tellraw @s [\
 tellraw @s [\
   {\
     "translate": "hygrave.config.grave_remote_looting_requirements.owners.gamemodes",\
-    "fallback": "    Game Modes: ",\
+    "fallback": "    Game Modes ",\
     "hover_event": {\
       "action":"show_text",\
       "value": {\
         "translate": "hygrave.config_description.grave_remote_looting_requirements.owners.gamemodes",\
-        "fallback": "§a⬛ §7→§r Players in that game mode can remotely loot the grave (if other requirements are also met).\n§c⬛ §7→§r Players in that game mode cannot remotely loot the grave.\n\n§bS §7→§r Survival\n§bA §7→§r Adventure\n§bC §7→§r Creative\n\n§cS§7, §cA§7, §cC §7→§r Essentially disables looting the grave for owners of the grave.\n\n§8Default: §aS§8, §aA§8, §aC"\
+        "fallback": "§a✔ §7→§r Players in that game mode can remotely loot the grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot remotely loot the grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables remotely looting the grave."\
       }\
     }\
+  }\
+]
+
+##>>> Survival
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.owners.gamemodes.survival",\
+    "fallback": "      Survival: "\
   },\
   {\
-    "translate": "§7[%s§7|%s§7|%s§7]",\
+    "translate": "§7[%s§7]",\
     "with": [\
       {\
-        "translate": "%s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.survival",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.owners.gamemodes.survival",\
-            "fallback": "Click to toggle the config's value for survival game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'survival'}"\
-        }\
-      },\
-      {\
-        "translate": " %s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.adventure",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.owners.gamemodes.adventure",\
-            "fallback": "Click to toggle the config's value for adventure game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'adventure'}"\
-        }\
-      },\
-      {\
-        "translate": " %s",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.creative",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.owners.gamemodes.creative",\
-            "fallback": "Click to toggle the config's value for creative game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'creative'}"\
-        }\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.survival",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
       }\
-    ]\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for survival game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'survival'}"\
+    }\
+  }\
+]
+
+##>>> Adventure
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.owners.gamemodes.adventure",\
+    "fallback": "      Adventure: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.adventure",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for adventure game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'adventure'}"\
+    }\
+  }\
+]
+
+##>>> Creative
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.owners.gamemodes.creative",\
+    "fallback": "      Creative: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.owners.gamemodes.creative",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for creative game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/owners/gamemodes {gamemode:'creative'}"\
+    }\
   }\
 ]
 
@@ -418,82 +440,104 @@ tellraw @s [\
 tellraw @s [\
   {\
     "translate": "hygrave.config.grave_remote_looting_requirements.non_owners.gamemodes",\
-    "fallback": "    Game Modes: ",\
+    "fallback": "    Game Modes ",\
     "hover_event": {\
       "action":"show_text",\
       "value": {\
         "translate": "hygrave.config_description.grave_remote_looting_requirements.non_owners.gamemodes",\
-        "fallback": "§a⬛ §7→§r Players in that game mode can remotely loot the grave (if other requirements are also met).\n§c⬛ §7→§r Players in that game mode cannot remotely loot the grave.\n\n§bS §7→§r Survival\n§bA §7→§r Adventure\n§bC §7→§r Creative\n\n§cS§7, §cA§7, §cC §7→§r Essentially disables looting the grave for non-owners of the grave.\n\n§8Default: §aS§8, §aA§8, §aC"\
+        "fallback": "§a✔ §7→§r Players in that game mode can remotely loot the grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot remotely loot the grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables remotely looting the grave."\
       }\
     }\
+  }\
+]
+
+##>>> Survival
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.non_owners.gamemodes.survival",\
+    "fallback": "      Survival: "\
   },\
   {\
-    "translate": "§7[%s§7|%s§7|%s§7]",\
+    "translate": "§7[%s§7]",\
     "with": [\
       {\
-        "translate": "%s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.survival",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.non_owners.gamemodes.survival",\
-            "fallback": "Click to toggle the config's value for survival game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'survival'}"\
-        }\
-      },\
-      {\
-        "translate": " %s ",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.adventure",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.non_owners.gamemodes.adventure",\
-            "fallback": "Click to toggle the config's value for adventure game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'adventure'}"\
-        }\
-      },\
-      {\
-        "translate": " %s",\
-        "with": [\
-          {\
-            "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.creative",\
-            "storage": "hygrave:common",\
-            "interpret": true\
-          }\
-        ],\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_change_description.toggle.grave_remote_looting_requirements.non_owners.gamemodes.creative",\
-            "fallback": "Click to toggle the config's value for creative game mode."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'creative'}"\
-        }\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.survival",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
       }\
-    ]\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for survival game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'survival'}"\
+    }\
+  }\
+]
+
+##>>> Adventure
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.non_owners.gamemodes.adventure",\
+    "fallback": "      Adventure: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.adventure",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for adventure game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'adventure'}"\
+    }\
+  }\
+]
+
+##>>> Creative
+tellraw @s [\
+  {\
+    "translate": "hygrave.config.grave_remote_looting_requirements.non_owners.gamemodes.creative",\
+    "fallback": "      Creative: "\
+  },\
+  {\
+    "translate": "§7[%s§7]",\
+    "with": [\
+      {\
+        "nbt": "configs.text.requirements.grave_remote_looting_requirements.non_owners.gamemodes.creative",\
+        "storage": "hygrave:common",\
+        "interpret": true,\
+        "color": "aqua"\
+      }\
+    ],\
+    "hover_event": {\
+      "action": "show_text",\
+      "value": {\
+        "translate": "hygrave.config_change_description.toggle",\
+        "fallback": "Click to toggle the config's value for creative game mode.\n§8Default: ❌"\
+      }\
+    },\
+    "click_event": {\
+      "action": "run_command",\
+      "command": "/function hygrave:internal/config/toggle/requirements/grave_remote_looting_requirements/non_owners/gamemodes {gamemode:'creative'}"\
+    }\
   }\
 ]
 
