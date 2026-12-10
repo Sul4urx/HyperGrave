@@ -20,6 +20,7 @@ execute if data storage hygrave:common configs.value.graves{freeze_grave_despawn
 execute if data storage hygrave:common configs.value.graves{freeze_grave_despawn_time:1b} run data modify storage hygrave:common configs.text.graves.freeze_grave_despawn_time set value "§a∞"
 
 ## Item Despawn Time
+## TODO: Change ID
 execute unless score (dropped_contents/item_despawn_time) hygrave.config matches 0.. run scoreboard players set (dropped_contents/item_despawn_time) hygrave.config 2700
 
 execute store result storage hygrave:common configs.value.dropped_contents.item.despawn_time int 1 run scoreboard players get (dropped_contents/item_despawn_time) hygrave.config

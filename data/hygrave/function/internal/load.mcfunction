@@ -118,6 +118,9 @@ function hygrave:internal/misc/store_data_version
 ## Determine command versions
 function hygrave:internal/misc/determine_commands
 
+## Register defaults
+function hygrave:internal/config/register_defaults
+
 ## Run loop functions
 function hygrave:internal/loop/1s
 function hygrave:internal/loop/1t

@@ -62,40 +62,6 @@ function hygrave:internal/config/open_page/grave_appearance/text_display_propert
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.text_display_properties",\
-            "fallback": "Click to go back to page 'Text Display Properties'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/text_display_properties'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/text_display_properties/text'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/dialog/templates/menu {parent_page_path: "grave_appearance/text_display_properties", page_path: "grave_appearance/text_display_properties/text"}
 
 tellraw @s ""

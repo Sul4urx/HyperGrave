@@ -14,78 +14,23 @@ tellraw @s [\
 ]
 
 ##> Keep After Death
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_locator.keep_after_death",\
-    "fallback": "  Keep After Death: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_locator.keep_after_death",\
-        "fallback": "If true, the item is kept inside the player's inventory even after death."\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.items.grave_locator.keep_after_death",\
-        "storage": "hygrave:common",\
-        "interpret": true\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.toggle",\
-        "fallback": "Click to toggle the config's value."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/toggle/items/grave_locator/keep_after_death"\
-    }\
-  }\
-]
+function hygrave:internal/config/dialog/templates/enum {\
+  id: "items.grave_locator.keep_after_death",\
+  path: "items/grave_locator/keep_after_death",\
+  indent: "  ", title: "Keep After Death",\
+  description: "If true, the item is kept inside the player's inventory even after death."\
+}
 
 ##> Show Distance
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_locator.show_distance",\
-    "fallback": "  Show Distance: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_locator.show_distance",\
-        "fallback": "If true, shows the approximate distance from the player's position to the grave's position."\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.items.grave_locator.show_distance",\
-        "storage": "hygrave:common",\
-        "interpret": true\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.toggle",\
-        "fallback": "Click to toggle the config's value."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/toggle/items/grave_locator/show_distance"\
-    }\
-  }\
-]
+function hygrave:internal/config/dialog/templates/enum {\
+  id: "items.grave_locator.show_distance",\
+  path: "items/grave_locator/show_distance",\
+  indent: "  ", title: "Show Distance",\
+  description: "If true, shows the approximate distance from the player's position to the grave's position."\
+}
 
 ## Locatable Grave Types
+## TODO: Specify default value
 tellraw @s [\
   "",\
   {\
@@ -194,41 +139,7 @@ tellraw @s [\
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.items",\
-            "fallback": "Click to go back to page 'Items'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'items'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'items/grave_locator'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/dialog/templates/menu {parent_page_path: "items", page_path: "items/grave_locator"}
 
 ##
 tellraw @s ""

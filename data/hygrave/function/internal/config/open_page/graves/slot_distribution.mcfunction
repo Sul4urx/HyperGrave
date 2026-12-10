@@ -941,40 +941,6 @@ tellraw @s [\
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.graves",\
-            "fallback": "Click to go back to page 'Graves'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves/slot_distribution'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/dialog/templates/menu {parent_page_path: "graves", page_path: "graves/slot_distribution"}
 
 tellraw @s ""
