@@ -67,7 +67,6 @@ function hygrave:internal/config/dialog/templates/show_grave_info/entry {\
 }
 
 ## LOC
-## TODO: Fix
 function hygrave:internal/config/dialog/templates/show_grave_info/entry {\
   id: "location_xyz", title: "  LOC:§l   ",\
   description: "Whether the coordinates of the grave should be shown. §7(LOcation Coordinates)"\
