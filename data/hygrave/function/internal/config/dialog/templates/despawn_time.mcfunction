@@ -1,4 +1,3 @@
-## TODO: Fix infinity symbol
 $tellraw @s [\
   "",\
   {\
@@ -58,7 +57,15 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_toggle_description.freeze_item_despawn_time",\
-            "fallback": "Click to freeze/unfreeze the despawn time. Freezing a despawn time will pause all of despawn times."\
+            "fallback": "Click to freeze/unfreeze the despawn time. Freezing a despawn time will pause all of despawn times.\n\n§8Default: %s",\
+            "with": [\
+              {\
+                "nbt": "configs.default.text.$(freeze_id)",\
+                "storage": "hygrave:common",\
+                "color": "dark_gray",\
+                "interpret": true \
+              }\
+            ]\
           }\
         },\
         "click_event": {\
