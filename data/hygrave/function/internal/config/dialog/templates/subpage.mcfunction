@@ -1,4 +1,3 @@
-##> Grave Model
 $tellraw @s [\
   "",\
   {\

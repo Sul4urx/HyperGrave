@@ -1,4 +1,3 @@
-## Config page menu
 $tellraw @s [\
   "",\
   {\
