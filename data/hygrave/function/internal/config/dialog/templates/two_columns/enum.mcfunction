@@ -1,4 +1,5 @@
 $tellraw @s [\
+  "",\
   {\
     "translate": "hygrave.config.$(id_1)",\
     "fallback": "$(indent)$(title_1): ",\

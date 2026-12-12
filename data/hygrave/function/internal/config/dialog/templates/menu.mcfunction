@@ -1,5 +1,6 @@
 ## Config page menu
 $tellraw @s [\
+  "",\
   {\
     "translate": "§7[%s§7|%s§7]",\
     "with": [\

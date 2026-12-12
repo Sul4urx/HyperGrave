@@ -1,5 +1,6 @@
 ## TODO: Fix infinity symbol
 $tellraw @s [\
+  "",\
   {\
     "translate": "hygrave.config.$(id)",\
     "fallback": "$(indent)$(title): ",\

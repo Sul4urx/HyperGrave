@@ -1,5 +1,6 @@
 ##> Grave Model
 $tellraw @s [\
+  "",\
   {\
     "translate": "hygrave.config.$(id)",\
     "fallback": "$(indent)$(title): ",\
