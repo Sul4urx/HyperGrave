@@ -16,7 +16,7 @@ execute unless score (graves/freeze_grave_despawn_time) hygrave.config matches 0
 
 execute store result storage hygrave:common configs.value.graves.freeze_grave_despawn_time byte 1 run scoreboard players get (graves/freeze_grave_despawn_time) hygrave.config
 
-execute if data storage hygrave:common configs.value.graves{freeze_grave_despawn_time:0b} run data modify storage hygrave:common configs.text.graves.freeze_grave_despawn_time set value "§c∞"
+execute if data storage hygrave:common configs.value.graves{freeze_grave_despawn_time:0b} run data modify storage hygrave:common configs.text.graves.freeze_grave_despawn_time set value "§c∝"
 execute if data storage hygrave:common configs.value.graves{freeze_grave_despawn_time:1b} run data modify storage hygrave:common configs.text.graves.freeze_grave_despawn_time set value "§a∞"
 
 ## Item Despawn Time
@@ -31,7 +31,7 @@ execute unless score (dropped_contents/freeze_item_despawn_time) hygrave.config 
 
 execute store result storage hygrave:common configs.value.dropped_contents.freeze_item_despawn_time byte 1 run scoreboard players get (dropped_contents/freeze_item_despawn_time) hygrave.config
 
-execute if data storage hygrave:common configs.value.dropped_contents{freeze_item_despawn_time:0b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_item_despawn_time set value "§c∞"
+execute if data storage hygrave:common configs.value.dropped_contents{freeze_item_despawn_time:0b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_item_despawn_time set value "§c∝"
 execute if data storage hygrave:common configs.value.dropped_contents{freeze_item_despawn_time:1b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_item_despawn_time set value "§a∞"
 
 ## XP Despawn Time
@@ -46,7 +46,7 @@ execute unless score (dropped_contents/freeze_xp_despawn_time) hygrave.config ma
 
 execute store result storage hygrave:common configs.value.dropped_contents.freeze_xp_despawn_time byte 1 run scoreboard players get (dropped_contents/freeze_xp_despawn_time) hygrave.config
 
-execute if data storage hygrave:common configs.value.dropped_contents{freeze_xp_despawn_time:0b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_xp_despawn_time set value "§c∞"
+execute if data storage hygrave:common configs.value.dropped_contents{freeze_xp_despawn_time:0b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_xp_despawn_time set value "§c∝"
 execute if data storage hygrave:common configs.value.dropped_contents{freeze_xp_despawn_time:1b} run data modify storage hygrave:common configs.text.dropped_contents.freeze_xp_despawn_time set value "§a∞"
 
 ## Mod Compatibility Mode / Item Collection Distance
