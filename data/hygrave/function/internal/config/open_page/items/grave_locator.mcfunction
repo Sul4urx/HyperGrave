@@ -30,7 +30,6 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Locatable Grave Types
-## TODO: Specify default value
 function hygrave:internal/config/dialog/templates/4_named_enums {\
   parent_id: "items.grave_locator.locatable_grave_types",\
   parent_path: "items/grave_locator/locatable_grave_types",\

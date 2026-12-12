@@ -27,7 +27,15 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_1)",\
-            "fallback": "$(click_description_1)"\
+            "fallback": "$(click_description_1),\n\n§8Default: %s",\
+            "with": [\
+              {\
+                "nbt": "configs.default.text.$(parent_id).$(id_1)",\
+                "storage": "hygrave:common",\
+                "color": "dark_gray",\
+                "interpret": true \
+              }\
+            ]\
           }\
         },\
         "click_event": {\
@@ -48,7 +56,15 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_2)",\
-            "fallback": "$(click_description_2)"\
+            "fallback": "$(click_description_2),\n\n§8Default: %s",\
+            "with": [\
+              {\
+                "nbt": "configs.default.text.$(parent_id).$(id_2)",\
+                "storage": "hygrave:common",\
+                "color": "dark_gray",\
+                "interpret": true \
+              }\
+            ]\
           }\
         },\
         "click_event": {\
@@ -69,7 +85,15 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_3)",\
-            "fallback": "$(click_description_3)"\
+            "fallback": "$(click_description_3),\n\n§8Default: %s",\
+            "with": [\
+              {\
+                "nbt": "configs.default.text.$(parent_id).$(id_3)",\
+                "storage": "hygrave:common",\
+                "color": "dark_gray",\
+                "interpret": true \
+              }\
+            ]\
           }\
         },\
         "click_event": {\
@@ -90,7 +114,15 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_4)",\
-            "fallback": "$(click_description_4)"\
+            "fallback": "$(click_description_4),\n\n§8Default: %s",\
+            "with": [\
+              {\
+                "nbt": "configs.default.text.$(parent_id).$(id_4)",\
+                "storage": "hygrave:common",\
+                "color": "dark_gray",\
+                "interpret": true \
+              }\
+            ]\
           }\
         },\
         "click_event": {\
