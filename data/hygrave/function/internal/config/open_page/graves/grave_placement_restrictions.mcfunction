@@ -7,13 +7,10 @@
 tellraw @s ""
 
 ## Category: Grave Placement Restrictions
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_placement_restrictions",\
-    "fallback": "Graves §7/ §r§lGrave Placement Restrictions"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "graves.grave_placement_restrictions", parent_title: "Graves", title: "Grave Placement Restrictions",\
+  description: "The blocks that a grave cannot generate on or generate in.\n\n§bℹ This config might be a bit confusing. Remember that if a condition is set to false, that would mean that graves will not be restricted to generate in that condition, meaning graves can generate in that condition."\
+}
 
 ## Air
 function hygrave:internal/config/dialog/templates/enum {\

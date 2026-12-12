@@ -7,13 +7,10 @@
 tellraw @s ""
 
 ## Category: Click Behavior
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.click_behavior",\
-    "fallback": "Grave Interaction §7/ §r§lClick Behavior"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "grave_interaction.click_behavior", parent_title: "Grave Interaction", title: "Click Behavior",\
+  description: "What happens when a player clicks on the grave."\
+}
 
 ## While ICD is not activated
 function hygrave:internal/config/dialog/templates/group {\

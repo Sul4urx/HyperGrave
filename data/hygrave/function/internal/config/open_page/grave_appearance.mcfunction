@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Appearance
-tellraw @s {"translate": "hygrave.config_category.grave_appearance","fallback": "§lGrave Appearance"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "grave_appearance", title: "Grave Appearance",\
+  description: "All configs about dropped items and XP from graves."\
+}
 
 ##> Grave Model
 function hygrave:internal/config/dialog/templates/subpage {\

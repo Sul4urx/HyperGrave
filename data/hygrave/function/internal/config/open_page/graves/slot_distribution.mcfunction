@@ -7,13 +7,10 @@
 tellraw @s ""
 
 ## Category: Slot Distribution
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.slot_distribution.",\
-    "fallback": "Graves §7/ §r§lSlot Distribution"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "graves.slot_distribution", parent_title: "Graves", title: "Slot Distribution",\
+  description: "The slots to remove, keep or take.\n\n§bℹ This config has a higher priority than the Graves / Item Distribution config."\
+}
 
 ## Slots
 tellraw @s [\

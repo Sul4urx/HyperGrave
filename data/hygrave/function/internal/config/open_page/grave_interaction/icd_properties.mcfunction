@@ -7,13 +7,10 @@
 tellraw @s ""
 
 ## Category: ICD Properties
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.icd",\
-    "fallback": "Grave Interaction §7/ §r§lICD Properties"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "grave_interaction.icd_properties", parent_title: "Grave Interaction", title: "ICD Properties",\
+  description: "The properties of the ICD feature.\n\n§bℹ If you don't know what ICD is, refer to the in-game help menu for more information (Use §3/trigger hygrave.help§b)."\
+}
 
 ## Activate For
 function hygrave:internal/config/dialog/templates/enum {\

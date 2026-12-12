@@ -34,7 +34,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.requirements",\
-            "fallback": "All configs about requirements to accomplish certain tasks like looting graves or generating graves\nClick to open page 'Requirements'."\
+            "fallback": "All configs about requirements to accomplish certain tasks like looting graves or generating graves.\nClick to open page 'Requirements'."\
             }\
           },\
         "click_event": {\
@@ -49,7 +49,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.dropped_contents",\
-            "fallback": "All unrelated configs"\
+            "fallback": "All unrelated configs."\
             }\
           },\
         "click_event": {\
@@ -64,7 +64,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.graves",\
-            "fallback": "All configs about graves in general\nClick to open page 'Graves'."\
+            "fallback": "All configs about graves in general.\nClick to open page 'Graves'."\
             }\
           },\
         "click_event": {\
@@ -88,7 +88,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.dropped_contents",\
-            "fallback": "All configs about dropped items and XP from graves\nClick to open page 'Dropped Contents'."\
+            "fallback": "All configs about dropped items and XP from graves.\nClick to open page 'Dropped Contents'."\
             }\
           },\
         "click_event": {\
@@ -103,7 +103,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.grave_interaction",\
-            "fallback": "All configs about interacting with graves\nClick to open page 'Grave Interaction'."\
+            "fallback": "All configs about interacting with graves.\nClick to open page 'Grave Interaction'."\
             }\
           },\
         "click_event": {\
@@ -127,7 +127,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.grave_appearance",\
-            "fallback": "All configs about styles and appearances of graves\nClick to open page 'Grave Style & Appearance'."\
+            "fallback": "All configs about styles and appearances of graves.\nClick to open page 'Grave Style & Appearance'."\
             }\
           },\
         "click_event": {\
@@ -142,7 +142,7 @@ tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_page_open_description.grave_appearance",\
-            "fallback": "All configs about custom items that this data pack adds\nClick to open page 'Items'."\
+            "fallback": "All configs about custom items that HyperGrave adds.\nClick to open page 'Items'."\
             }\
           },\
         "click_event": {\

@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Requirements
-tellraw @s {"translate": "hygrave.config_category.requirements","fallback": "§lRequirements"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "requirements", title: "Requirements",\
+  description: "All configs about requirements to accomplish certain tasks like looting graves or generating graves."\
+}
 
 ##> Looting Graves
 function hygrave:internal/config/dialog/templates/subpage {\

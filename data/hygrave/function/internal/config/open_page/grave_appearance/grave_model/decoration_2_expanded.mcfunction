@@ -5,13 +5,9 @@
 tellraw @s ""
 
 ## Category: Grave Model
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_model",\
-    "fallback": "Grave Appearance §7/ §r§lGrave Model"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2_without_desc {\
+  id: "grave_appearance.grave_model", parent_title: "Grave Appearance", title: "Grave Model" \
+}
 
 ## Player Head
 function hygrave:internal/config/dialog/templates/collapsed_group {\

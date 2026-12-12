@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Dropped Contents
-tellraw @s {"translate": "hygrave.config_category.dropped_contents","fallback": "§lDropped Contents"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "dropped_contents", title: "Dropped Contents",\
+  description: "All configs about dropped items and XP from graves."\
+}
 
 ##> Invulnerable Items
 function hygrave:internal/config/dialog/templates/enum {\

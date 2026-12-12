@@ -5,13 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Looting Requirements
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_looting_requirements",\
-    "fallback": "Requirements §7/ §r§lLooting Graves"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "requirements", parent_title: "Requirements", title: "Looting Graves",\
+  description: "The requirements to loot a grave."\
+}
 
 ##> Owners
 tellraw @s [\

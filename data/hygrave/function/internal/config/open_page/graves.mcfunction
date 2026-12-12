@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Graves
-tellraw @s {"translate": "hygrave.config_category.graves","fallback": "§lGraves"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "graves", title: "Graves",\
+  description: "All configs about graves in general."\
+}
 
 ##> Drop Contents On Despawn
 function hygrave:internal/config/dialog/templates/enum {\

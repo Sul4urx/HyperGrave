@@ -4,8 +4,11 @@
 ##
 tellraw @s ""
 
-## Category: General / Very Secret Page
-tellraw @s {"translate": "hygrave.config_category.general","fallback": "General §7/ §c§lVery Secret Page"}
+## Category: Very Secret Page
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "very_secret_page", title: "§c§lVery Secret Page",\
+  description: "I recommend you leave this place!"\
+}
 
 ##> Annoying Mode
 function hygrave:internal/config/dialog/templates/enum {\

@@ -7,13 +7,10 @@
 tellraw @s ""
 
 ## Category: Item Distribution
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.item_distribution.",\
-    "fallback": "Graves §7/ §r§lItem Distribution"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "graves.item_distribution", parent_title: "Graves", title: "Item Distribution",\
+  description: "The items to remove, keep or take."\
+}
 
 ## Grave Generation Fail
 function hygrave:internal/config/dialog/templates/group {\

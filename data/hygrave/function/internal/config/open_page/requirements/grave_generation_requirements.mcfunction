@@ -5,13 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Generation Requirements
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_generation_requirements",\
-    "fallback": "Requirements §7/ §r§lGenerating Graves"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "requirements", parent_title: "Requirements", title: "Generating Graves",\
+  description: "The requirements to generate a grave.\n\n§bℹ This doesn't change the amount of XP or item that should be deleted or kept. For that use other configs such as Item Distribution and XP Distribution."\
+}
 
 ##> With Items
 function hygrave:internal/config/dialog/templates/group {\

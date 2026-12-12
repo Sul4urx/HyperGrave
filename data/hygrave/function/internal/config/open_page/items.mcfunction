@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Items
-tellraw @s {"translate": "hygrave.config_category.items","fallback": "§lItems"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "items", title: "Items",\
+  description: "All configs about custom items that HyperGrave adds."\
+}
 
 ##> Grave Locator
 function hygrave:internal/config/dialog/templates/subpage {\

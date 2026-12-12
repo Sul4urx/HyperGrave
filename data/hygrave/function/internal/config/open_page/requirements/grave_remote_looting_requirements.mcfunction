@@ -5,13 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Remote Looting Requirements
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_remote_looting_requirements",\
-    "fallback": "Requirements §7/ §r§lRemotely Looting Graves"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "requirements", parent_title: "Requirements", title: "Remotely Looting Graves",\
+  description: "The requirements to remotely loot a grave."\
+}
 
 ##> Owners
 tellraw @s [\

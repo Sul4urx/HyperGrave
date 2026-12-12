@@ -5,7 +5,7 @@
 tellraw @s ""
 
 ## Category: General
-tellraw @s {"translate": "hygrave.config_category.general","fallback": "§lGeneral"}
+function hygrave:internal/config/dialog/templates/category/level_1_without_desc {id: "general", title: "General"}
 
 ##> Change Game Rules
 function hygrave:internal/config/dialog/templates/enum {\

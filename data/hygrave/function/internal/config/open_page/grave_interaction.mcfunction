@@ -5,7 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Interaction
-tellraw @s {"translate": "hygrave.config_category.grave_interaction","fallback": "§lGrave Interaction"}
+function hygrave:internal/config/dialog/templates/category/level_1 {\
+  id: "grave_interaction", title: "Grave Interaction",\
+  description: "All configs about interacting with graves."\
+}
 
 ##> ICD Properties
 function hygrave:internal/config/dialog/templates/subpage {\

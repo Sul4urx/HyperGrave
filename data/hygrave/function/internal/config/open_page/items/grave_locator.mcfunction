@@ -5,13 +5,10 @@
 tellraw @s ""
 
 ## Category: Grave Locator
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_locator",\
-    "fallback": "Items §7/ §r§lGrave Locator"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "items.grave_locator", parent_title: "Items", title: "Grave Locator",\
+  description: "All configs related to the grave locator item."\
+}
 
 ##> Keep After Death
 function hygrave:internal/config/dialog/templates/enum {\
