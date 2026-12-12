@@ -37,34 +37,11 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
   id: "requirements.grave_generation_requirements.with_item.gamemodes",\
+  path: "requirements/grave_generation_requirements/with_item/gamemodes",\
   indent: "    ", title: "Game Modes",\
-  description: "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating the grave for players with items."\
-}
-
-##>>> Survival
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.with_item.gamemodes.survival",\
-  path: "requirements/grave_generation_requirements/with_item/gamemodes/survival",\
-  indent: "      ", title: "Survival",\
-  description: "If false, players in survival game mode cannot generate a grave."\
-}
-
-##>>> Adventure
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.with_item.gamemodes.adventure",\
-  path: "requirements/grave_generation_requirements/with_item/gamemodes/adventure",\
-  indent: "      ", title: "Adventure",\
-  description: "If false, players in adventure game mode cannot generate a grave."\
-}
-
-##>>> Creative
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.with_item.gamemodes.creative",\
-  path: "requirements/grave_generation_requirements/with_item/gamemodes/creative",\
-  indent: "      ", title: "Creative",\
-  description: "If false, players in creative game mode cannot generate a grave."\
+  description: "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating a grave for players with items."\
 }
 
 ##> Without Item
@@ -83,34 +60,11 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
   id: "requirements.grave_generation_requirements.no_item.gamemodes",\
+  path: "requirements/grave_generation_requirements/no_item/gamemodes",\
   indent: "    ", title: "Game Modes",\
-  description: "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating the grave for players without items."\
-}
-
-##>>> Survival
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.no_item.gamemodes.survival",\
-  path: "requirements/grave_generation_requirements/no_item/gamemodes/survival",\
-  indent: "      ", title: "Survival",\
-  description: "If false, players in survival game mode cannot generate a grave."\
-}
-
-##>>> Adventure
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.no_item.gamemodes.adventure",\
-  path: "requirements/grave_generation_requirements/no_item/gamemodes/adventure",\
-  indent: "      ", title: "Adventure",\
-  description: "If false, players in adventure game mode cannot generate a grave."\
-}
-
-##>>> Creative
-function hygrave:internal/config/dialog/templates/enum {\
-  id: "requirements.grave_generation_requirements.no_item.gamemodes.creative",\
-  path: "requirements/grave_generation_requirements/no_item/gamemodes/creative",\
-  indent: "      ", title: "Creative",\
-  description: "If false, players in creative game mode cannot generate a grave."\
+  description: "§a✔ §7→§r Players in that game mode can generate a grave (if other requirements are also met).\n§c❌ §7→§r Players in that game mode cannot generate a grave.\n\n§eTIP: Setting all of them to §c❌§e essentially disables generating a grave for players without items."\
 }
 
 ##
