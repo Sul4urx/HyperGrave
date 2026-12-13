@@ -33,13 +33,13 @@ function hygrave:internal/config/dialog/templates/4_named_enums {\
   indent: "  ", title: "Locatable Grave Types",\
   description: "The types of grave that a grave locator can locate\n\nFor example if AO (Active Owners) is true, the grave locator can locate all active graves that belong to the player holding the grave locator.\n\nIf all types are set to false, essentially disables grave locator.",\
   \
-  id_1: "ao", name_1: "AO", click_description_1: "Click to toggle the config's value for active graves that belong to the player holding the grave locator.",\
+  id_1: "ao", name_1: "AO", click_description_1: "Click to toggle the config's value for active graves that belong to the player holding the grave locator (§lA§rctive §lO§rwner).",\
   \
-  id_2: "bo", name_2: "BO", click_description_2: "Click to toggle the config's value for broken graves that belong to the player holding the grave locator.",\
+  id_2: "bo", name_2: "BO", click_description_2: "Click to toggle the config's value for broken graves that belong to the player holding the grave locator (§lB§rroken §lO§rwner).",\
   \
-  id_3: "an", name_3: "AN", click_description_3: "Click to toggle the config's value for active graves that don't belong to the player holding the grave locator.",\
+  id_3: "an", name_3: "AN", click_description_3: "Click to toggle the config's value for active graves that don't belong to the player holding the grave locator (§lA§rctive §lN§ron-Owner).",\
   \
-  id_4: "bn", name_4: "BN", click_description_4: "Click to toggle the config's value for broken graves that don't belong to the player holding the grave locator.",\
+  id_4: "bn", name_4: "BN", click_description_4: "Click to toggle the config's value for broken graves that don't belong to the player holding the grave locator (§lB§rroken §lN§ron-Owner).",\
   \
 }
 

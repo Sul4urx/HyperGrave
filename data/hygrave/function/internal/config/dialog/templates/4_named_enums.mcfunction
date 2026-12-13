@@ -27,7 +27,7 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_1)",\
-            "fallback": "$(click_description_1),\n\n§8Default: %s",\
+            "fallback": "$(click_description_1)\n\n§8Default: %s",\
             "with": [\
               {\
                 "nbt": "configs.default.text.$(parent_id).$(id_1)",\
@@ -56,7 +56,7 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_2)",\
-            "fallback": "$(click_description_2),\n\n§8Default: %s",\
+            "fallback": "$(click_description_2)\n\n§8Default: %s",\
             "with": [\
               {\
                 "nbt": "configs.default.text.$(parent_id).$(id_2)",\
@@ -85,7 +85,7 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_3)",\
-            "fallback": "$(click_description_3),\n\n§8Default: %s",\
+            "fallback": "$(click_description_3)\n\n§8Default: %s",\
             "with": [\
               {\
                 "nbt": "configs.default.text.$(parent_id).$(id_3)",\
@@ -114,7 +114,7 @@ $tellraw @s [\
           "action": "show_text",\
           "value": {\
             "translate": "hygrave.config_change_description.toggle.$(parent_id).$(id_4)",\
-            "fallback": "$(click_description_4),\n\n§8Default: %s",\
+            "fallback": "$(click_description_4)\n\n§8Default: %s",\
             "with": [\
               {\
                 "nbt": "configs.default.text.$(parent_id).$(id_4)",\

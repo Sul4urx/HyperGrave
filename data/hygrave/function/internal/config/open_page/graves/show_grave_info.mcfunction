@@ -18,7 +18,7 @@ tellraw @s [\
       "action": "show_text",\
       "value": {\
         "translate": "hygrave.config_description.graves.show_grave_info.ao",\
-        "fallback": "For active graves that belong to the reader (§lA§rctive §lO§rwner)"\
+        "fallback": "For active graves that belong to the reader (§lA§rctive §lO§rwner)."\
       }\
     }\
   },\
@@ -28,7 +28,7 @@ tellraw @s [\
       "action": "show_text",\
       "value": {\
         "translate": "hygrave.config_description.graves.show_grave_info.bo",\
-        "fallback": "For destroyed graves that belong to the reader (§lB§rroken §lO§rwner)"\
+        "fallback": "For destroyed graves that belong to the reader (§lB§rroken §lO§rwner)."\
       }\
     }\
   },\
@@ -38,7 +38,7 @@ tellraw @s [\
       "action": "show_text",\
       "value": {\
         "translate": "hygrave.config_description.graves.show_grave_info.an",\
-        "fallback": "For active graves that belong to other players (§lA§rctive §lN§ron-Owner)"\
+        "fallback": "For active graves that belong to other players (§lA§rctive §lN§ron-Owner)."\
       }\
     }\
   },\
@@ -48,7 +48,7 @@ tellraw @s [\
       "action": "show_text",\
       "value": {\
         "translate": "hygrave.config_description.graves.show_grave_info.bn",\
-        "fallback": "For destroyed graves that belong to other players (§lB§rroken §lN§ron-Owner)"\
+        "fallback": "For destroyed graves that belong to other players (§lB§rroken §lN§ron-Owner)."\
       }\
     }\
   }\
