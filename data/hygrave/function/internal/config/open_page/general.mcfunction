@@ -24,48 +24,12 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##>> Item Collection Distance
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.mod_compatibility_mode.item_collection_distance",\
-    "fallback": "    Item Collection Distance: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.mod_compatibility_mode.item_collection_distance",\
-        "fallback": "The distance (in blocks) an item must be from the grave in order to be collected by the grave.\nThe bigger the value, the lower the risk of losing items, but the more likely to collect additional dropped items.\n\n§8Default: 4"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.general.'mod_compatibility_mode/item_collection_distance'",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": [\
-        {\
-          "translate": "hygrave.config_change_description.replace_value",\
-          "fallback": "Click to change the config's value. \nReplace §o?§r with the value you want to change the config to."\
-        }, "\n\n", \
-        {\
-          "translate": "hygrave.config_change_description.shift_clicking_bad_idea",\
-          "fallback": "§7Remember that I said click, not shift-click!\nShift-clicking will summon a curiosity demon!"\
-        },\
-      ]\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/general/mod_compatibility_mode/item_collection_distance {value: ?}"\
-    },\
-    "insertion": "I wonder what happens if I set this config to the number 4!" \
-  }\
-]
+function hygrave:internal/config/dialog/templates/mysterious_value {\
+  id: "general.'mod_compatibility_mode/item_collection_distance'",\
+  path: "general/mod_compatibility_mode/item_collection_distance",\
+  indent: "    ", title: "Item Collection Distance",\
+  description: "The distance (in blocks) an item must be from the grave in order to be collected by the grave.\nThe bigger the value, the lower the risk of losing items, but the more likely to collect additional dropped items."\
+}
 
 ##
 tellraw @s ""
