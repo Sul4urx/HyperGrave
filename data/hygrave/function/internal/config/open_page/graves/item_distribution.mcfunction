@@ -74,16 +74,16 @@ function hygrave:internal/config/dialog/templates/group {\
 
 ##>> Items
 function hygrave:internal/config/dialog/templates/item_list {\
-  id: "graves.item_distribution.grave_generation_success.remove_items",\
-  path: "graves/item_distribution/grave_generation_success/remove/item_ids",\
+  id: "graves.item_distribution.grave_generation_success.keep_items",\
+  path: "graves/item_distribution/grave_generation_success/keep/item_ids",\
   indent: "      ", title: "Items",\
   description: "A list of IDs of items. These items will be kept inside the player's inventory."\
 }
 
 ## Enchantments
 function hygrave:internal/config/dialog/templates/ench_list {\
-  id: "graves.item_distribution.grave_generation_success.remove_enchs",\
-  path: "graves/item_distribution/grave_generation_success/remove/ench_ids",\
+  id: "graves.item_distribution.grave_generation_success.keep_enchs",\
+  path: "graves/item_distribution/grave_generation_success/keep/ench_ids",\
   indent: "      ", title: "Enchantments",\
   description: "A list of IDs of enchantments. Items with these enchantments will be kept inside the player's inventory."\
 }
