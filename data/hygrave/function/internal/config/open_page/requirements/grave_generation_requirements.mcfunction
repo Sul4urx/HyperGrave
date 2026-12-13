@@ -6,7 +6,7 @@ tellraw @s ""
 
 ## Category: Grave Generation Requirements
 function hygrave:internal/config/dialog/templates/category/level_2 {\
-  id: "requirements", parent_title: "Requirements", title: "Generating Graves",\
+  id: "requirements.grave_generation_requirements", parent_title: "Requirements", title: "Generating Graves",\
   description: "The requirements to generate a grave.\n\n§bℹ This doesn't change the amount of XP or item that should be deleted or kept. For that use other configs such as Item Distribution and XP Distribution."\
 }
 

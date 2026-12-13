@@ -26,13 +26,11 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
 }
 
 ## Decoration 2
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.decoration_2",\
-    "fallback": "  Decoration 2: "\
-  }\
-]
-
+function hygrave:internal/config/dialog/templates/group {\
+  id: "grave_appearance.grave_model.decoration_2",\
+  indent: "  ", title: "Decoration 2",\
+  description: "The model of decoration 2."\
+}
 
 ##> Render
 function hygrave:internal/config/dialog/templates/enum {\

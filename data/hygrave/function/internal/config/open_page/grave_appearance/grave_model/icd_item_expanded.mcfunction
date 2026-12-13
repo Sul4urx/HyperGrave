@@ -17,7 +17,6 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
   description: "The model of the player head part of the grave."\
 }
 
-
 ## Decoration 1
 function hygrave:internal/config/dialog/templates/collapsed_group {\
   id: "grave_appearance.grave_model.decoration_1",\
@@ -35,12 +34,11 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
 }
 
 ## ICD Item
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item",\
-    "fallback": "  ICD Item: "\
-  }\
-]
+function hygrave:internal/config/dialog/templates/group {\
+  id: "grave_appearance.grave_model.icd_item",\
+  indent: "  ", title: "ICD Item",\
+  description: "The model of the ICD item.\n\n§bℹ If you don't know what ICD is, refer to the in-game help menu for more information (Use §3/trigger hygrave.help§b)."\
+}
 
 
 ##> Render

@@ -11,19 +11,11 @@ function hygrave:internal/config/dialog/templates/category/level_2_without_desc 
 }
 
 ## Player Head
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.player_head",\
-    "fallback": "  Player Head: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.player_head",\
-        "fallback": "The model of the player head part of a grave."\
-      }\
-    }\
-  }\
-]
+function hygrave:internal/config/dialog/templates/group {\
+  id: "grave_appearance.grave_model.player_head",\
+  indent: "  ", title: "Player Head",\
+  description: "The model of the player head part of the grave."\
+}
 
 ##> Render
 function hygrave:internal/config/dialog/templates/enum {\
