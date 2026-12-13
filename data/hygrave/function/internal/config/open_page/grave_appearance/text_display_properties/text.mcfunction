@@ -13,7 +13,7 @@ function hygrave:internal/config/dialog/templates/category/level_3 {\
 tellraw @s [\
   "",\
   {\
-    "translate": "hygrave.config.text_display_properties.text.line_1",\
+    "translate": "hygrave.config.grave_appearance.text_display_properties.text.line_1",\
     "fallback": "  Line 1:"\
   }\
 ]
@@ -24,7 +24,7 @@ function hygrave:internal/config/open_page/grave_appearance/text_display_propert
 tellraw @s [\
   "\n",\
   {\
-    "translate": "hygrave.config.text_display_properties.text.line_2",\
+    "translate": "hygrave.config.grave_appearance.text_display_properties.text.line_2",\
     "fallback": "  Line 2:"\
   }\
 ]
@@ -35,7 +35,7 @@ function hygrave:internal/config/open_page/grave_appearance/text_display_propert
 tellraw @s [\
   "\n",\
   {\
-    "translate": "hygrave.config.text_display_properties.text.line_3",\
+    "translate": "hygrave.config.grave_appearance.text_display_properties.text.line_3",\
     "fallback": "  Line 3:"\
   }\
 ]

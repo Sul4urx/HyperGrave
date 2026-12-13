@@ -8,7 +8,7 @@ tellraw @s ""
 tellraw @s [\
   "",\
   {\
-    "translate": "hygrave.config_category.show_grave_info",\
+    "translate": "hygrave.config_category.graves.show_grave_info",\
     "fallback": "Graves §7/ §r§lShow Grave Info"\
   },\
   "\n\n           ",\
@@ -17,7 +17,7 @@ tellraw @s [\
     "hover_event": {\
       "action": "show_text",\
       "value": {\
-        "translate": "hygrave.config_description.show_grave_info.ao",\
+        "translate": "hygrave.config_description.graves.show_grave_info.ao",\
         "fallback": "For active graves that belong to the reader (§lA§rctive §lO§rwner)"\
       }\
     }\
@@ -27,7 +27,7 @@ tellraw @s [\
     "hover_event": {\
       "action": "show_text",\
       "value": {\
-        "translate": "hygrave.config_description.show_grave_info.bo",\
+        "translate": "hygrave.config_description.graves.show_grave_info.bo",\
         "fallback": "For destroyed graves that belong to the reader (§lB§rroken §lO§rwner)"\
       }\
     }\
@@ -37,7 +37,7 @@ tellraw @s [\
     "hover_event": {\
       "action": "show_text",\
       "value": {\
-        "translate": "hygrave.config_description.show_grave_info.an",\
+        "translate": "hygrave.config_description.graves.show_grave_info.an",\
         "fallback": "For active graves that belong to other players (§lA§rctive §lN§ron-Owner)"\
       }\
     }\
@@ -47,7 +47,7 @@ tellraw @s [\
     "hover_event": {\
       "action": "show_text",\
       "value": {\
-        "translate": "hygrave.config_description.show_grave_info.bn",\
+        "translate": "hygrave.config_description.graves.show_grave_info.bn",\
         "fallback": "For destroyed graves that belong to other players (§lB§rroken §lN§ron-Owner)"\
       }\
     }\
