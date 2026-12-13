@@ -5,13 +5,11 @@
 tellraw @s ""
 
 ## Category: Text Display Properties
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.text_display_properties",\
-    "fallback": "Grave Appearance §7/ §r§lText Display Properties"\
-  }\
-]
+function hygrave:internal/config/dialog/templates/category/level_2 {\
+  id: "grave_appearance.text_display_properties",\
+  parent_title: "Grave Appearance", title: "Text Display Properties",\
+  description: "The properties of the text display part of the grave, which normally shows the owner's name, the GID and the despawn time."\
+}
 
 ##> Text
 function hygrave:internal/config/dialog/templates/subpage {\
