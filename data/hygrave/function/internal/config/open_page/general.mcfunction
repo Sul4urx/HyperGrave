@@ -31,11 +31,19 @@ function hygrave:internal/config/dialog/templates/mysterious_value {\
   description: "The distance (in blocks) an item must be from the grave in order to be collected by the grave.\nThe bigger the value, the lower the risk of losing items, but the more likely to collect additional dropped items."\
 }
 
+# ##> Reset
+# function hygrave:internal/config/dialog/templates/button {\
+#   id: "general.reset", action: "run_command",\
+#   command: "/function hygrave:internal/config/reset/ask",\
+#   indent: "  ", title: "§cReset",\
+#   description: "Click to reset all configs to their default values."\
+# }
+
 ##
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "general"}
+function hygrave:internal/config/dialog/templates/extended_menu {parent_page_path: "main", page_path: "general"}
 
 ##
 tellraw @s ""
