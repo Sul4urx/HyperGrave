@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Grave Interaction
-function hygrave:internal/config/dialog/templates/category/level_1 {\
+function hygrave:internal/config/tui/templates/category/level_1 {\
   id: "grave_interaction", title: "Grave Interaction",\
   description: "All configs about interacting with graves."\
 }
 
 ##> ICD Properties
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "grave_interaction.icd_properties",\
   path: "grave_interaction/icd_properties",\
   indent: "  ", title: "ICD Properties",\
@@ -19,7 +19,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Click Behavior
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "grave_interaction.click_behavior",\
   path: "grave_interaction/click_behavior",\
   indent: "  ", title: "Click Behavior",\
@@ -30,7 +30,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "grave_interaction"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "main", page_path: "grave_interaction"}
 
 ##
 tellraw @s ""

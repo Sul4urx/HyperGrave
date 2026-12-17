@@ -5,20 +5,20 @@
 tellraw @s ""
 
 ## Category: Grave Looting Requirements
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "requirements.grave_looting_requirements", parent_title: "Requirements", title: "Looting Graves",\
   description: "The requirements to loot a grave."\
 }
 
 ##> Owners
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "requirements.grave_looting_requirements.owners",\
   indent: "  ", title: "Owners",\
   description: "Grave looting requirements if the player owns the grave\n\nThe requirements here will only be applied if the player is the owner of the grave (i.e. is the player who generated this grave)."\
 }
 
 ##>> Items
-function hygrave:internal/config/dialog/templates/item_list {\
+function hygrave:internal/config/tui/templates/item_list {\
   id: "requirements.grave_looting_requirements.owners.item_ids",\
   path: "requirements/grave_looting_requirements/owners/item_ids",\
   indent: "    ", title: "Items",\
@@ -26,7 +26,7 @@ function hygrave:internal/config/dialog/templates/item_list {\
 }
 
 ##>>> Remove count
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_looting_requirements.owners.item_remove_count",\
   path: "requirements/grave_looting_requirements/owners/item_ids/change_remove_count",\
   indent: "      ", title: "Remove Count",\
@@ -34,7 +34,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> XP
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_looting_requirements.owners.xp.levels",\
   path: "requirements/grave_looting_requirements/owners/xp",\
   indent: "    ", title: "XP",\
@@ -42,7 +42,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
+function hygrave:internal/config/tui/templates/requirements/gamemodes {\
   id: "requirements.grave_looting_requirements.owners.gamemodes",\
   path: "requirements/grave_looting_requirements/owners/gamemodes",\
   indent: "    ", title: "Game Modes",\
@@ -50,14 +50,14 @@ function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
 }
 
 ##> Non-Owners
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "requirements.grave_looting_requirements.non_owners",\
   indent: "  ", title: "Non-Owners",\
   description: "Grave looting requirements if the player doesn't own the grave\n\nThe requirements here will only be applied if the player is not the owner of the grave (i.e. did not generate this grave)."\
 }
 
 ##>> Items
-function hygrave:internal/config/dialog/templates/item_list {\
+function hygrave:internal/config/tui/templates/item_list {\
   id: "requirements.grave_looting_requirements.non_owners.item_ids",\
   path: "requirements/grave_looting_requirements/non_owners/item_ids",\
   indent: "    ", title: "Items",\
@@ -65,7 +65,7 @@ function hygrave:internal/config/dialog/templates/item_list {\
 }
 
 ##>>> Remove count
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_looting_requirements.non_owners.item_remove_count",\
   path: "requirements/grave_looting_requirements/non_owners/item_ids/change_remove_count",\
   indent: "      ", title: "Remove Count",\
@@ -73,7 +73,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> XP
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_looting_requirements.owners.xp.levels",\
   path: "requirements/grave_looting_requirements/owners/xp",\
   indent: "    ", title: "XP",\
@@ -81,7 +81,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
+function hygrave:internal/config/tui/templates/requirements/gamemodes {\
   id: "requirements.grave_looting_requirements.non_owners.gamemodes",\
   path: "requirements/grave_looting_requirements/non_owners/gamemodes",\
   indent: "    ", title: "Game Modes",\
@@ -92,7 +92,7 @@ function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "requirements", page_path: "requirements/grave_looting_requirements"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "requirements", page_path: "requirements/grave_looting_requirements"}
 
 ##
 tellraw @s ""

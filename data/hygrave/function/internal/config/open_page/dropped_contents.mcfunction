@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Dropped Contents
-function hygrave:internal/config/dialog/templates/category/level_1 {\
+function hygrave:internal/config/tui/templates/category/level_1 {\
   id: "dropped_contents", title: "Dropped Contents",\
   description: "All configs about dropped items and XP from graves."\
 }
 
 ##> Invulnerable Items
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "dropped_contents.invulnerable_items",\
   path: "dropped_contents/invulnerable_items",\
   indent: "  ", title: "Invulnerable Items",\
@@ -19,7 +19,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Invulnerable XP
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "dropped_contents.invulnerable_xp",\
   path: "dropped_contents/invulnerable_xp",\
   indent: "  ", title: "Invulnerable XP",\
@@ -27,7 +27,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> No Gravity Items
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "dropped_contents.no_gravity_items",\
   path: "dropped_contents/no_gravity_items",\
   indent: "  ", title: "No Gravity Items",\
@@ -35,7 +35,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> No Gravity XP
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "dropped_contents.no_gravity_xp",\
   path: "dropped_contents/no_gravity_xp",\
   indent: "  ", title: "No Gravity XP",\
@@ -43,7 +43,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Item Despawn Time
-function hygrave:internal/config/dialog/templates/despawn_time {\
+function hygrave:internal/config/tui/templates/despawn_time {\
   id: "dropped_contents.item_despawn_time",\
   path: "dropped_contents/item_despawn_time",\
   freeze_id: "dropped_contents.freeze_item_despawn_time",\
@@ -53,7 +53,7 @@ function hygrave:internal/config/dialog/templates/despawn_time {\
 }
 
 ##> XP Despawn Time
-function hygrave:internal/config/dialog/templates/despawn_time {\
+function hygrave:internal/config/tui/templates/despawn_time {\
   id: "dropped_contents.xp_despawn_time",\
   path: "dropped_contents/xp_despawn_time",\
   freeze_id: "dropped_contents.freeze_xp_despawn_time",\
@@ -66,7 +66,7 @@ function hygrave:internal/config/dialog/templates/despawn_time {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "dropped_contents"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "main", page_path: "dropped_contents"}
 
 ##
 tellraw @s ""

@@ -7,13 +7,13 @@
 tellraw @s ""
 
 ## Category: Grave Placement Restrictions
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "graves.grave_placement_restrictions", parent_title: "Graves", title: "Grave Placement Restrictions",\
   description: "The blocks that a grave cannot generate on or generate in.\n\n§bℹ This config might be a bit confusing. Remember that if a condition is set to false, that would mean that graves will not be restricted to generate in that condition, meaning graves can generate in that condition."\
 }
 
 ## Air
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "graves.grave_placement_restrictions.on_air",\
   path: "graves/grave_placement_restrictions/on_air",\
   indent: "  ", title: "On Air",\
@@ -21,7 +21,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Water
-function hygrave:internal/config/dialog/templates/two_columns/enum {\
+function hygrave:internal/config/tui/templates/two_columns/enum {\
   id_1: "graves.grave_placement_restrictions.on_water",\
   path_1: "graves/grave_placement_restrictions/on_water",\
   indent: "  ", title_1: "On Water",\
@@ -36,7 +36,7 @@ function hygrave:internal/config/dialog/templates/two_columns/enum {\
 }
 
 ## Lava
-function hygrave:internal/config/dialog/templates/two_columns/enum {\
+function hygrave:internal/config/tui/templates/two_columns/enum {\
   id_1: "graves.grave_placement_restrictions.on_lava",\
   path_1: "graves/grave_placement_restrictions/on_lava",\
   indent: "  ", title_1: "On Lava",\
@@ -51,7 +51,7 @@ function hygrave:internal/config/dialog/templates/two_columns/enum {\
 }
 
 ## (Non-)Solid Blocks
-function hygrave:internal/config/dialog/templates/two_columns/enum {\
+function hygrave:internal/config/tui/templates/two_columns/enum {\
   id_1: "graves.grave_placement_restrictions.on_non_solid_blocks",\
   path_1: "graves/grave_placement_restrictions/on_non_solid_blocks",\
   indent: "  ", title_1: "On Non-Solid Blocks",\
@@ -66,7 +66,7 @@ function hygrave:internal/config/dialog/templates/two_columns/enum {\
 }
 
 ## Build Height Limit
-function hygrave:internal/config/dialog/templates/two_columns/enum {\
+function hygrave:internal/config/tui/templates/two_columns/enum {\
   id_1: "graves.grave_placement_restrictions.above_build_height_limit",\
   path_1: "graves/grave_placement_restrictions/above_build_height_limit",\
   indent: "  ", title_1: "Above Build Height Limit",\
@@ -84,6 +84,6 @@ function hygrave:internal/config/dialog/templates/two_columns/enum {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "graves", page_path: "graves/grave_placement_restrictions"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "graves", page_path: "graves/grave_placement_restrictions"}
 
 tellraw @s ""

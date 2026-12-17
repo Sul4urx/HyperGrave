@@ -7,7 +7,7 @@
 tellraw @s ""
 
 ## Category: Slot Distribution
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "graves.slot_distribution", parent_title: "Graves", title: "Slot Distribution",\
   description: "The slots to remove, keep or take.\n\n§bℹ This config has a higher priority than the Graves / Item Distribution config."\
 }
@@ -938,6 +938,6 @@ tellraw @s [\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "graves", page_path: "graves/slot_distribution"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "graves", page_path: "graves/slot_distribution"}
 
 tellraw @s ""

@@ -5,20 +5,20 @@
 tellraw @s ""
 
 ## Category: Grave Generation Requirements
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "requirements.grave_generation_requirements", parent_title: "Requirements", title: "Generating Graves",\
   description: "The requirements to generate a grave.\n\n§bℹ This doesn't change the amount of XP or item that should be deleted or kept. For that use other configs such as Item Distribution and XP Distribution."\
 }
 
 ##> With Items
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "requirements.grave_generation_requirements.with_item",\
   indent: "  ", title: "With Items",\
   description: "Grave generation requirements if the player's inventory is not empty\n\nThe requirements here will only be applied if the player has at least one item in their inventory.."\
 }
 
 ##>> Items
-function hygrave:internal/config/dialog/templates/item_list {\
+function hygrave:internal/config/tui/templates/item_list {\
   id: "requirements.grave_generation_requirements.with_item.item_ids",\
   path: "requirements/grave_generation_requirements/with_item/item_ids",\
   indent: "    ", title: "Items",\
@@ -26,7 +26,7 @@ function hygrave:internal/config/dialog/templates/item_list {\
 }
 
 ##>> XP
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_generation_requirements.with_item.xp.levels",\
   path: "requirements/grave_generation_requirements/with_item/xp",\
   indent: "    ", title: "XP",\
@@ -34,7 +34,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
+function hygrave:internal/config/tui/templates/requirements/gamemodes {\
   id: "requirements.grave_generation_requirements.with_item.gamemodes",\
   path: "requirements/grave_generation_requirements/with_item/gamemodes",\
   indent: "    ", title: "Game Modes",\
@@ -42,14 +42,14 @@ function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
 }
 
 ##> Without Item
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "requirements.grave_generation_requirements.no_item",\
   indent: "  ", title: "Without Items",\
   description: "Grave generation requirements if the player's inventory is empty.\n\nThe requirements here will only be applied if the player has no items in their inventory."\
 }
 
 ##>> XP
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "requirements.grave_generation_requirements.no_item.xp.levels",\
   path: "requirements/grave_generation_requirements/no_item/xp",\
   indent: "    ", title: "XP",\
@@ -57,7 +57,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ##>> Game Modes
-function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
+function hygrave:internal/config/tui/templates/requirements/gamemodes {\
   id: "requirements.grave_generation_requirements.no_item.gamemodes",\
   path: "requirements/grave_generation_requirements/no_item/gamemodes",\
   indent: "    ", title: "Game Modes",\
@@ -68,6 +68,6 @@ function hygrave:internal/config/dialog/templates/requirements/gamemodes {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "requirements", page_path: "requirements/grave_generation_requirements"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "requirements", page_path: "requirements/grave_generation_requirements"}
 
 tellraw @s ""

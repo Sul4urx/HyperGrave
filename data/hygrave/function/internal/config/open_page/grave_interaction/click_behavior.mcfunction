@@ -7,20 +7,20 @@
 tellraw @s ""
 
 ## Category: Click Behavior
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "grave_interaction.click_behavior", parent_title: "Grave Interaction", title: "Click Behavior",\
   description: "What happens when a player clicks on the grave."\
 }
 
 ## While ICD is not activated
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "grave_interaction.click_behavior.icd_is_not_active",\
   indent: "  ", title:  "While ICD is not activated",\
   description: "The click behavior if ICD is not activated."\
 }
 
 ## Left-click
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.click_behavior.icd_is_not_active.attack",\
   path: "grave_interaction/click_behavior/icd_is_not_active/attack",\
   indent: "    ", title: "Left-click",\
@@ -28,7 +28,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Right-click
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.click_behavior.icd_is_not_active.use",\
   path: "grave_interaction/click_behavior/icd_is_not_active/use",\
   indent: "    ", title: "Right-click",\
@@ -36,14 +36,14 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## While ICD is activated
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "grave_interaction.click_behavior.icd_is_active",\
   indent: "  ", title:  "While ICD is activated",\
   description: "The click behavior if ICD is activated\n\n§bℹ If you don't know what ICD is, refer to the in-game help menu for more information (Use §3/trigger hygrave.help§b)."\
 }
 
 ## Left-click
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.click_behavior.icd_is_active.attack",\
   path: "grave_interaction/click_behavior/icd_is_active/attack",\
   indent: "    ", title: "Left-click",\
@@ -51,7 +51,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Right-click
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.click_behavior.icd_is_active.use",\
   path: "grave_interaction/click_behavior/icd_is_active/use",\
   indent: "    ", title: "Right-click",\
@@ -62,6 +62,6 @@ function hygrave:internal/config/dialog/templates/enum {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "grave_interaction", page_path: "grave_interaction/click_behavior"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "grave_interaction", page_path: "grave_interaction/click_behavior"}
 
 tellraw @s ""

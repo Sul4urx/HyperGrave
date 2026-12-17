@@ -5,14 +5,14 @@
 tellraw @s ""
 
 ## Category: Text Display Properties
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "grave_appearance.text_display_properties",\
   parent_title: "Grave Appearance", title: "Text Display Properties",\
   description: "The properties of the text display part of the grave, which normally shows the owner's name, the GID and the despawn time."\
 }
 
 ##> Text
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "grave_appearance.text_display_properties.text",\
   path: "grave_appearance/text_display_properties/text",\
   indent: "  ", title: "Text",\
@@ -20,7 +20,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> ICD Text
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "grave_appearance.text_display_properties.icd_text",\
   path: "grave_appearance/text_display_properties/icd_text",\
   indent: "  ", title: "ICD Text",\
@@ -31,6 +31,6 @@ function hygrave:internal/config/dialog/templates/subpage {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "grave_appearance", page_path: "grave_appearance/text_display_properties"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "grave_appearance", page_path: "grave_appearance/text_display_properties"}
 
 tellraw @s ""

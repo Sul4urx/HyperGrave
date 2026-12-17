@@ -7,20 +7,20 @@
 tellraw @s ""
 
 ## Category: Item Distribution
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "graves.item_distribution", parent_title: "Graves", title: "Item Distribution",\
   description: "The items to remove, keep or take."\
 }
 
 ## Grave Generation Fail
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "graves.item_distribution.grave_generation_fail",\
   indent: "  ", title: "Grave Generation Fail",\
   description: "The item distribution if the player failed to generate a grave (i.e. didn't have nessecary requirements to generate a grave)"\
 }
 
 ##> Operation
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "graves.item_distribution.grave_generation_fail.operation",\
   path: "graves/item_distribution/grave_generation_fail/operation",\
   indent: "    ", title: "Operation",\
@@ -28,7 +28,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Naturalize Drop Acceleration
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "graves.item_distribution.grave_generation_fail.naturalize_drop_acceleration",\
   path: "graves/item_distribution/grave_generation_fail/naturalize_drop_acceleration",\
   indent: "    ", title: "Naturalize Drop Acceleration",\
@@ -36,21 +36,21 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Grave Generation Success
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "graves.item_distribution.grave_generation_success",\
   indent: "  ", title: "Grave Generation Success",\
   description: "The item distribution if the player successfully generated a grave (i.e. had nessecary requirements to generate a grave).\n\n§bℹ Items that don't match any of the item predicates in the fields below will be taken by the grave instead.\n\n§6ℹ Requirements for generating graves are applied as if items have already been distributed using this field. For example if a diamond is required to generate a grave and the item distribution config removes all diamonds on grave generation success, the grave will not generate and the field Grave Generation Fail would be used instead. This can be a bit confusing, but it could be important."\
 }
 
 ##> Remove
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "graves.item_distribution.grave_generation_success.remove",\
   indent: "    ", title: "Remove",\
   description: "Items that will fully get removed from the player's inventory."\
 }
 
 ##>> Items
-function hygrave:internal/config/dialog/templates/item_list {\
+function hygrave:internal/config/tui/templates/item_list {\
   id: "graves.item_distribution.grave_generation_success.remove_items",\
   path: "graves/item_distribution/grave_generation_success/remove/item_ids",\
   indent: "      ", title: "Items",\
@@ -58,7 +58,7 @@ function hygrave:internal/config/dialog/templates/item_list {\
 }
 
 ## Enchantments
-function hygrave:internal/config/dialog/templates/ench_list {\
+function hygrave:internal/config/tui/templates/ench_list {\
   id: "graves.item_distribution.grave_generation_success.remove_enchs",\
   path: "graves/item_distribution/grave_generation_success/remove/ench_ids",\
   indent: "      ", title: "Enchantments",\
@@ -66,14 +66,14 @@ function hygrave:internal/config/dialog/templates/ench_list {\
 }
 
 ##> Keep
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "graves.item_distribution.grave_generation_success.keep",\
   indent: "    ", title: "Keep",\
   description: "Items that will get kept inside the player's inventory."\
 }
 
 ##>> Items
-function hygrave:internal/config/dialog/templates/item_list {\
+function hygrave:internal/config/tui/templates/item_list {\
   id: "graves.item_distribution.grave_generation_success.keep_items",\
   path: "graves/item_distribution/grave_generation_success/keep/item_ids",\
   indent: "      ", title: "Items",\
@@ -81,7 +81,7 @@ function hygrave:internal/config/dialog/templates/item_list {\
 }
 
 ## Enchantments
-function hygrave:internal/config/dialog/templates/ench_list {\
+function hygrave:internal/config/tui/templates/ench_list {\
   id: "graves.item_distribution.grave_generation_success.keep_enchs",\
   path: "graves/item_distribution/grave_generation_success/keep/ench_ids",\
   indent: "      ", title: "Enchantments",\
@@ -92,6 +92,6 @@ function hygrave:internal/config/dialog/templates/ench_list {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "graves", page_path: "graves/item_distribution"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "graves", page_path: "graves/item_distribution"}
 
 tellraw @s ""

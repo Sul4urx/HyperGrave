@@ -5,10 +5,10 @@
 tellraw @s ""
 
 ## Category: General
-function hygrave:internal/config/dialog/templates/category/level_1_without_desc {id: "general", title: "General"}
+function hygrave:internal/config/tui/templates/category/level_1_without_desc {id: "general", title: "General"}
 
 ##> Change Game Rules
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "general.change_gamerules",\
   path: "general/change_gamerules",\
   indent: "  ", title: "Change Game Rules",\
@@ -16,7 +16,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Mod Compatibility Mode
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "general.mod_compatibility_mode",\
   path: "general/mod_compatibility_mode",\
   indent: "  ", title: "§3Mod Compatibility Mode",\
@@ -24,7 +24,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##>> Item Collection Distance
-function hygrave:internal/config/dialog/templates/mysterious_value {\
+function hygrave:internal/config/tui/templates/mysterious_value {\
   id: "general.'mod_compatibility_mode/item_collection_distance'",\
   path: "general/mod_compatibility_mode/item_collection_distance",\
   indent: "    ", title: "Item Collection Distance",\
@@ -32,7 +32,7 @@ function hygrave:internal/config/dialog/templates/mysterious_value {\
 }
 
 # ##> Reset
-# function hygrave:internal/config/dialog/templates/button {\
+# function hygrave:internal/config/tui/templates/button {\
 #   id: "general.reset", action: "run_command",\
 #   command: "/function hygrave:internal/config/reset/ask",\
 #   indent: "  ", title: "§cReset",\
@@ -43,7 +43,7 @@ function hygrave:internal/config/dialog/templates/mysterious_value {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/extended_menu {parent_page_path: "main", page_path: "general"}
+function hygrave:internal/config/tui/templates/extended_menu {parent_page_path: "main", page_path: "general"}
 
 ##
 tellraw @s ""

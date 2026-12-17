@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Grave Locator
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "items.grave_locator", parent_title: "Items", title: "Grave Locator",\
   description: "All configs related to the grave locator item."\
 }
 
 ##> Keep After Death
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "items.grave_locator.keep_after_death",\
   path: "items/grave_locator/keep_after_death",\
   indent: "  ", title: "Keep After Death",\
@@ -19,7 +19,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Show Distance
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "items.grave_locator.show_distance",\
   path: "items/grave_locator/show_distance",\
   indent: "  ", title: "Show Distance",\
@@ -27,7 +27,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Locatable Grave Types
-function hygrave:internal/config/dialog/templates/4_named_enums {\
+function hygrave:internal/config/tui/templates/4_named_enums {\
   parent_id: "items.grave_locator.locatable_grave_types",\
   parent_path: "items/grave_locator/locatable_grave_types",\
   indent: "  ", title: "Locatable Grave Types",\
@@ -47,7 +47,7 @@ function hygrave:internal/config/dialog/templates/4_named_enums {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "items", page_path: "items/grave_locator"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "items", page_path: "items/grave_locator"}
 
 ##
 tellraw @s ""

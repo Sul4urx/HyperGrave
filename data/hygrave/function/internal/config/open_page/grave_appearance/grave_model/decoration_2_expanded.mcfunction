@@ -5,12 +5,12 @@
 tellraw @s ""
 
 ## Category: Grave Model
-function hygrave:internal/config/dialog/templates/category/level_2_without_desc {\
+function hygrave:internal/config/tui/templates/category/level_2_without_desc {\
   id: "grave_appearance.grave_model", parent_title: "Grave Appearance", title: "Grave Model" \
 }
 
 ## Player Head
-function hygrave:internal/config/dialog/templates/collapsed_group {\
+function hygrave:internal/config/tui/templates/collapsed_group {\
   id: "grave_appearance.grave_model.player_head",\
   path: "grave_appearance/grave_model/player_head",\
   indent: "  ", title: "Player Head",\
@@ -18,7 +18,7 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
 }
 
 ## Decoration 1
-function hygrave:internal/config/dialog/templates/collapsed_group {\
+function hygrave:internal/config/tui/templates/collapsed_group {\
   id: "grave_appearance.grave_model.decoration_1",\
   path: "grave_appearance/grave_model/decoration_1",\
   indent: "  ", title: "Decoration 1",\
@@ -26,14 +26,14 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
 }
 
 ## Decoration 2
-function hygrave:internal/config/dialog/templates/group {\
+function hygrave:internal/config/tui/templates/group {\
   id: "grave_appearance.grave_model.decoration_2",\
   indent: "  ", title: "Decoration 2",\
   description: "The model of decoration 2."\
 }
 
 ##> Render
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_appearance.grave_model.decoration_2.render",\
   path: "grave_appearance/grave_model/decoration_2/render",\
   indent: "    ", title: "Render",\
@@ -41,7 +41,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Render (ICD)
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_appearance.grave_model.decoration_2.render_icd",\
   path: "grave_appearance/grave_model/decoration_2/render_icd",\
   indent: "    ", title: "Render (ICD)",\
@@ -49,7 +49,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Shape
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_appearance.grave_model.decoration_2.shape",\
   path: "grave_appearance/grave_model/decoration_2/shape",\
   indent: "    ", title: "Shape",\
@@ -57,7 +57,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Position
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_appearance.grave_model.decoration_2.position",\
   path: "grave_appearance/grave_model/decoration_2/position",\
   indent: "    ", title: "Position",\
@@ -65,7 +65,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Texture
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_appearance.grave_model.decoration_2.texture",\
   path: "grave_appearance/grave_model/decoration_2/texture",\
   indent: "    ", title: "Texture",\
@@ -73,7 +73,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## ICD Item
-function hygrave:internal/config/dialog/templates/collapsed_group {\
+function hygrave:internal/config/tui/templates/collapsed_group {\
   id: "grave_appearance.grave_model.icd_item",\
   path: "grave_appearance/grave_model/icd_item",\
   indent: "  ", title: "ICD Item",\
@@ -84,7 +84,7 @@ function hygrave:internal/config/dialog/templates/collapsed_group {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "grave_appearance", page_path: "grave_appearance/grave_model/decoration_2_expanded"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "grave_appearance", page_path: "grave_appearance/grave_model/decoration_2_expanded"}
 
 ##
 tellraw @s ""

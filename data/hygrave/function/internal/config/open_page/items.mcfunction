@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Items
-function hygrave:internal/config/dialog/templates/category/level_1 {\
+function hygrave:internal/config/tui/templates/category/level_1 {\
   id: "items", title: "Items",\
   description: "All configs about custom items that HyperGrave adds."\
 }
 
 ##> Grave Locator
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "items.grave_locator",\
   path: "items/grave_locator",\
   indent: "  ", title: "Grave Locator",\
@@ -22,7 +22,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "items"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "main", page_path: "items"}
 
 ##
 tellraw @s ""

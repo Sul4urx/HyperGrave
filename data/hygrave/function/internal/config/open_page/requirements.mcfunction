@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Requirements
-function hygrave:internal/config/dialog/templates/category/level_1 {\
+function hygrave:internal/config/tui/templates/category/level_1 {\
   id: "requirements", title: "Requirements",\
   description: "All configs about requirements to accomplish certain tasks like looting graves or generating graves."\
 }
 
 ##> Looting Graves
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "requirements.grave_looting_requirements",\
   path: "requirements/grave_looting_requirements",\
   indent: "  ", title: "Looting Graves",\
@@ -19,7 +19,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Remotely Looting Graves
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "requirements.grave_remote_looting_requirements",\
   path: "requirements/grave_remote_looting_requirements",\
   indent: "  ", title: "Remotely Looting Graves",\
@@ -27,7 +27,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Generating Graves
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "requirements.grave_generation_requirements",\
   path: "requirements/grave_generation_requirements",\
   indent: "  ", title: "Generating Graves",\
@@ -38,7 +38,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "requirements"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "main", page_path: "requirements"}
 
 ##
 tellraw @s ""

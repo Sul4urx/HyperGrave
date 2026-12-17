@@ -5,13 +5,13 @@
 tellraw @s ""
 
 ## Category: Graves
-function hygrave:internal/config/dialog/templates/category/level_1 {\
+function hygrave:internal/config/tui/templates/category/level_1 {\
   id: "graves", title: "Graves",\
   description: "All configs about graves in general."\
 }
 
 ##> Drop Contents On Despawn
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "graves.drop_contents_on_despawn",\
   path: "graves/drop_contents_on_despawn",\
   indent: "  ", title: "Drop Contents On Despawn",\
@@ -19,7 +19,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> Grave Despawn Time
-function hygrave:internal/config/dialog/templates/despawn_time {\
+function hygrave:internal/config/tui/templates/despawn_time {\
   id: "graves.despawn_time",\
   path: "graves/grave_despawn_time",\
   freeze_id: "graves.freeze_grave_despawn_time",\
@@ -29,7 +29,7 @@ function hygrave:internal/config/dialog/templates/despawn_time {\
 }
 
 ##> Grave Placement Restrictions
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "graves.grave_placement_restrictions",\
   path: "graves/grave_placement_restrictions",\
   indent: "  ", title: "Grave Placement Restrictions",\
@@ -37,7 +37,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Item Distribution
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "graves.item_distribution",\
   path: "graves/item_distribution",\
   indent: "  ", title: "Item Distribution",\
@@ -45,7 +45,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Show Grave Info
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "graves.show_grave_info",\
   path: "graves/show_grave_info",\
   indent: "  ", title: "Show Grave Info",\
@@ -53,7 +53,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Slot Distribution
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "graves.slot_distribution",\
   path: "graves/slot_distribution",\
   indent: "  ", title: "Slot Distribution",\
@@ -61,7 +61,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 }
 
 ##> Tell Grave Mini-Info
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "graves.tell_grave_mini_info",\
   path: "graves/tell_grave_mini_info",\
   indent: "  ", title: "Tell Grave Mini-Info",\
@@ -69,7 +69,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ##> XP Distribution
-function hygrave:internal/config/dialog/templates/subpage {\
+function hygrave:internal/config/tui/templates/subpage {\
   id: "graves.xp_distribution",\
   path: "graves/xp_distribution",\
   indent: "  ", title: "XP Distribution",\
@@ -80,7 +80,7 @@ function hygrave:internal/config/dialog/templates/subpage {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "main", page_path: "graves"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "main", page_path: "graves"}
 
 ##
 tellraw @s ""

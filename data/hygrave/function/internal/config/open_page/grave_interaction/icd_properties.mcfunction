@@ -7,13 +7,13 @@
 tellraw @s ""
 
 ## Category: ICD Properties
-function hygrave:internal/config/dialog/templates/category/level_2 {\
+function hygrave:internal/config/tui/templates/category/level_2 {\
   id: "grave_interaction.icd_properties", parent_title: "Grave Interaction", title: "ICD Properties",\
   description: "The properties of the ICD feature.\n\n§bℹ If you don't know what ICD is, refer to the in-game help menu for more information (Use §3/trigger hygrave.help§b)."\
 }
 
 ## Activate For
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.icd_properties.activate_for",\
   path: "grave_interaction/icd_properties/activate_for",\
   indent: "  ", title: "Activate For",\
@@ -21,7 +21,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Item Cycle Cooldown
-function hygrave:internal/config/dialog/templates/value {\
+function hygrave:internal/config/tui/templates/value {\
   id: "grave_interaction.icd_properties.item_cycle_cooldown",\
   path: "grave_interaction/icd_properties/item_cycle_cooldown",\
   indent: "  ", title: "Item Cycle Cooldown",\
@@ -29,7 +29,7 @@ function hygrave:internal/config/dialog/templates/value {\
 }
 
 ## Revert Sneaking Behavior
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.icd_properties.revert_sneaking_behavior",\
   path: "grave_interaction/icd_properties/revert_sneaking_behavior",\
   indent: "  ", title: "Revert Sneaking Behavior",\
@@ -37,7 +37,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Silent
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.icd_properties.silent",\
   path: "grave_interaction/icd_properties/silent",\
   indent: "  ", title: "Silent",\
@@ -45,7 +45,7 @@ function hygrave:internal/config/dialog/templates/enum {\
 }
 
 ## Switch Text Display
-function hygrave:internal/config/dialog/templates/enum {\
+function hygrave:internal/config/tui/templates/enum {\
   id: "grave_interaction.icd_properties.switch_text_display",\
   path: "grave_interaction/icd_properties/switch_text_display",\
   indent: "  ", title: "Switch Text Display",\
@@ -56,6 +56,6 @@ function hygrave:internal/config/dialog/templates/enum {\
 tellraw @s ""
 
 ## Config page menu
-function hygrave:internal/config/dialog/templates/menu {parent_page_path: "grave_interaction", page_path: "grave_interaction/icd_properties"}
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "grave_interaction", page_path: "grave_interaction/icd_properties"}
 
 tellraw @s ""
