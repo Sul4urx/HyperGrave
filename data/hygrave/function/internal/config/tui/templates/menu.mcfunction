@@ -1,14 +1,15 @@
 $tellraw @s [\
   "",\
   {\
-    "translate": "§7[%s§7|%s§7]",\
+    "translate": "§7[%s §7| %s§7]",\
     "with": [\
       {\
-        "text": "§c< Back ",\
+        "translate": "hygrave.config_menu.go_back",\
+        "fallback": "§c< Back",\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_go_back_description.previous",\
+            "translate": "hygrave.config_menu_description.go_back.previous",\
             "fallback": "Click to go back to the previous page.",\
           }\
         },\
@@ -18,11 +19,12 @@ $tellraw @s [\
         }\
       },\
       {\
-        "text": " §b🔃 Refresh",\
+        "translate": "hygrave.config_menu.refresh_page",\
+        "fallback": "§b🔃 Refresh",\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_refresh_page_description",\
+            "translate": "hygrave.config_menu_description.refresh_page",\
             "fallback": "Click to refresh this page."\
           }\
         },\
