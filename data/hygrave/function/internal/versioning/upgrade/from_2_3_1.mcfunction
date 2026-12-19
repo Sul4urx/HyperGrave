@@ -1,0 +1,20 @@
+#@> Executed from:
+#@>   function hygrave:internal/load
+
+## Resolve breaking changes
+
+##> commit 2c4bf17 "fix(config)!: change the ids of some configs to a more template-friendly one"
+function hygrave:internal/versioning/upgrade/resolve_breaking/2c4bf17
+
+## Data version
+function hygrave:internal/misc/store_data_version
+
+## Success message
+tellraw @a {\
+  "translate": "hygrave.versioning.successful_upgrade.from_2_3_1_to_2_4_0",\
+  "fallback": "\n§aSuccessfully upgraded HyperGrave 2.3.1 to 2.4.0.\n\n§aYou do not need to do anything else. Enjoy!\n"\
+}
+
+## Run loop functions
+function hygrave:internal/loop/1s
+function hygrave:internal/loop/1t
