@@ -1,3 +1,7 @@
+#@> Executed from:
+#@>   function hygrave:internal/load
+#@>   function hygrave:internal/config/reset
+
 data modify storage hygrave:common configs.default.value set value {\
     general: {\
         change_gamerules: true,\

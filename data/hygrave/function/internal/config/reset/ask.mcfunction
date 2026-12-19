@@ -1,3 +1,6 @@
+#@> Executed from:
+#@>   function hygrave:internal/config/tui/templates/extended_menu
+
 tellraw @s [\
     {\
         "translate": "hygrave.config_reset.confirmation_ask",\

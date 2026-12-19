@@ -1,3 +1,5 @@
+#@> !NO_PCOMMENT
+
 $tellraw @s [\
   {\
     "translate": "hygrave.config.$(id)",\
