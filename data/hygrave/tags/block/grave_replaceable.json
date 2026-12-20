@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "#minecraft:speleothems",
+      "required": false
+    },
+    {
       "id": "#minecraft:wall_corals",
       "required": false
     },
@@ -130,6 +134,10 @@
     },
     {
       "id": "minecraft:hanging_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:ice_crystal",
       "required": false
     },
     {
@@ -258,10 +266,6 @@
     },
     {
       "id": "minecraft:structure_void",
-      "required": false
-    },
-    {
-      "id": "minecraft:sulfur_spike",
       "required": false
     },
     {

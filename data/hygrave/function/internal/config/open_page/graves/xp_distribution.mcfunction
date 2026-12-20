@@ -5,343 +5,83 @@
 tellraw @s ""
 
 ## Category: XP Distribution
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.xp_distribution.",\
-    "fallback": "Graves §7/ §r§lXP Distribution"\
-  },\
-  {\
-    "text": " §bℹ",\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_category_description.xp_distribution",\
-        "fallback": "Each operation (remove, keep, take) is applied on a portion of player's XP. Each operation has something called weight, which determines this portion.\n\nOperations with a higher weight are applied on a higher portion of the player's XP.\n\nThe formula for the portion is:\n§6(Operation's weight) / (Total weight of all operations)"\
-      }\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/category/level_2 {\
+  id: "graves.xp_distribution", parent_title: "Graves", title: "XP Distribution",\
+  description: "The amount of XP to remove, keep or take.\n\nEach operation (remove, keep, take) is applied on a portion of player's XP. Each operation has something called weight, which determines this portion.\n\nOperations with a higher weight are applied on a higher portion of the player's XP.\n\nThe formula for the portion is:\n§6(Operation's weight) / (Total weight of all operations)\n\n§7For example if the operations were like this:\n\n§7• §fremove§7: §63§7\n§7• §fkeep§7: §68§7\n§7• §ftake§7: §65§7\n\n§7the total would be 3+8+5=§e16§7, so the portions would be like this:\n\n§7• §a3/16th§7 of the player's XP is removed\n§7• §a8/16th§7 of the player's XP is kept\n§7• §a5/16th§7 of the player's XP is taken"\
+}
 
 ## Grave Generation Fail
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_fail",\
-    "fallback": "  Grave Generation Fail: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_fail",\
-        "fallback": "The XP distribution if the player failed to generate a grave (i.e. didn't have nessecary requirements to generate a grave)."\
-      }\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/group {\
+  id: "graves.xp_distribution.grave_generation_fail",\
+  indent: "  ", title: "Grave Generation Fail",\
+  description: "The XP distribution if the player failed to generate a grave (i.e. didn't have nessecary requirements to generate a grave)."\
+}
 
 ##> Remove
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_fail.remove",\
-    "fallback": "    Remove: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_fail.remove",\
-        "fallback": "The weight of the 'remove' operation, which fully removes the player's XP.\n\n§8Default: 1"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_fail.remove",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §6?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/graves/xp_distribution/grave_generation_fail/remove {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "graves.xp_distribution.grave_generation_fail.remove",\
+  path: "graves/xp_distribution/grave_generation_fail/remove",\
+  indent: "    ", title: "Remove",\
+  description: "The weight of the 'remove' operation, which fully removes the player's XP."\
+}
 
 ##> Keep
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_fail.keep",\
-    "fallback": "    Keep: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.xp_distribution.grave_generation_fail.keep",\
-        "fallback": "The weight of the 'keep' operation, which keeps the XP in the player's inventory.\n\n§8Default: 2"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_fail.keep",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §6?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/graves/xp_distribution/grave_generation_fail/keep {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "graves.xp_distribution.grave_generation_fail.keep",\
+  path: "graves/xp_distribution/grave_generation_fail/keep",\
+  indent: "    ", title: "Keep",\
+  description: "The weight of the 'keep' operation, which keeps the XP in the player's inventory."\
+}
 
 ##> Total
-tellraw @s [\
-  {\
-    "translate": "hygrave.config_info.xp_distribution.grave_generation_fail.total",\
-    "fallback": "    §eTotal: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_info_description.xp_distribution.grave_generation_fail.total",\
-        "fallback": "The total weight of all operations.\n\n§bℹ The total weight must not become 0. If it does, all operations' weights will eventually reset."\
-      }\
-    }\
-  },\
-  {\
-    "translate": "%s",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_fail.total",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_info_number_description",\
-        "fallback": "This isn't a config you can change, this is just an info."\
-      }\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/info {\
+  id: "graves.xp_distribution.grave_generation_fail.total",\
+  indent: "    ", title: "§eTotal",\
+  description: "The total weight of all operations.\n\n§bℹ The total weight must not become 0. If it does, all operations' weights will eventually reset."\
+}
 
 ## Grave Generation Success
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_success",\
-    "fallback": "  Grave Generation Success ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_success",\
-        "fallback": "The XP distribution if the player successfully generated a grave (i.e. had nessecary requirements to generate a grave)."\
-      }\
-    }\
-  }\
-]
-
+function hygrave:internal/config/tui/templates/group {\
+  id: "graves.xp_distribution.grave_generation_success",\
+  indent: "  ", title: "Grave Generation Success",\
+  description: "The XP distribution if the player successfully generated a grave (i.e. had nessecary requirements to generate a grave)."\
+}
 ##> Remove
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_success.remove",\
-    "fallback": "    Remove: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_success.remove",\
-        "fallback": "The weight of the 'remove' operation, which fully removes the player's XP.\n\n§8Default: 1"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_success.remove",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §6?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/graves/xp_distribution/grave_generation_success/remove {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "graves.xp_distribution.grave_generation_success.remove",\
+  path: "graves/xp_distribution/grave_generation_success/remove",\
+  indent: "    ", title: "Remove",\
+  description: "The weight of the 'remove' operation, which fully removes the player's XP."\
+}
 
 ##> Keep
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_success.keep",\
-    "fallback": "    Keep: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_success.keep",\
-        "fallback": "The weight of the 'keep' operation, which keeps the XP in the player's inventory.\n\n§8Default: 0"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_success.keep",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §6?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/graves/xp_distribution/grave_generation_success/keep {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "graves.xp_distribution.grave_generation_success.keep",\
+  path: "graves/xp_distribution/grave_generation_success/keep",\
+  indent: "    ", title: "Keep",\
+  description: "The weight of the 'keep' operation, which keeps the XP in the player's inventory."\
+}
 
 ##> Take
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.xp_distribution.grave_generation_success.take",\
-    "fallback": "    Take: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config.xp_distribution.grave_generation_success.take",\
-        "fallback": "The weight of the 'take' operation, which gives the XP to the grave.\n\n§8Default: 11"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_success.take",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §6?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/graves/xp_distribution/grave_generation_success/take {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "graves.xp_distribution.grave_generation_success.take",\
+  path: "graves/xp_distribution/grave_generation_success/take",\
+  indent: "    ", title: "Take",\
+  description: "The weight of the 'take' operation, which gives the XP to the grave."\
+}
 
 ##> Total
-tellraw @s [\
-  {\
-    "translate": "hygrave.config_info.xp_distribution.grave_generation_success.total",\
-    "fallback": "    §eTotal: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_info_description.xp_distribution.grave_generation_success.total",\
-        "fallback": "The total weight of all operations.\n\n§bℹ The total weight must not become 0. If it does, all operations' weights will eventually reset."\
-      }\
-    }\
-  },\
-  {\
-    "translate": "%s",\
-    "with": [\
-      {\
-        "nbt": "configs.text.graves.xp_distribution.grave_generation_success.total",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_info_number_description",\
-        "fallback": "This isn't a config you can change, this is just an info."\
-      }\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/info {\
+  id: "graves.xp_distribution.grave_generation_success.total",\
+  indent: "    ", title: "§eTotal",\
+  description: "The total weight of all operations.\n\n§bℹ The total weight must not become 0. If it does, all operations' weights will eventually reset."\
+}
+
 
 ##
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.graves",\
-            "fallback": "Click to go back to page 'Graves'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves/xp_distribution'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "graves", page_path: "graves/xp_distribution"}
 
 tellraw @s ""
