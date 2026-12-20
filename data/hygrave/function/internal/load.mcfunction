@@ -101,6 +101,9 @@ scoreboard objectives add hygrave.help trigger
 ## Alpha version (Deprecated)
 scoreboard players set (namespace=hygrave,property=is_alpha,schema_version=1) hygrave.data_version 0
 
+## Register defaults
+function hygrave:internal/config/register_defaults
+
 ## Handle upgrades and downgrades
 execute if score (namespace=hygrave,property=is_alpha,schema_version=1) hygrave.data_version matches 1 if data storage hygrave:common data.schema_version_1 unless data storage hygrave:common data.schema_version_1.hygrave.data_version.version{major: 2, minor: 4, patch: 0} run return run function hygrave:internal/versioning/unsupported/alpha_version_change
 
@@ -117,9 +120,6 @@ function hygrave:internal/misc/store_data_version
 
 ## Determine command versions
 function hygrave:internal/misc/determine_commands
-
-## Register defaults
-function hygrave:internal/config/register_defaults
 
 ## Run loop functions
 function hygrave:internal/loop/1s
