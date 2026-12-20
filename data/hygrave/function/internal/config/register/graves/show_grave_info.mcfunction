@@ -102,13 +102,13 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{owner:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.owner set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{owner:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.owner set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.location.xyz byte 1 run scoreboard players get (graves/show_grave_info/ao/location.xyz) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.location{xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location.xyz set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.location{xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location.xyz set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.location_xyz byte 1 run scoreboard players get (graves/show_grave_info/ao/location.xyz) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{location_xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location_xyz set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{location_xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location_xyz set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.location.dim byte 1 run scoreboard players get (graves/show_grave_info/ao/location.dim) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.location{dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location.dim set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.location{dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location.dim set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.location_dim byte 1 run scoreboard players get (graves/show_grave_info/ao/location.dim) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{location_dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location_dim set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{location_dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.location_dim set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.despawn_time byte 1 run scoreboard players get (graves/show_grave_info/ao/despawn_time) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{despawn_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.despawn_time set value "§c❌"
@@ -118,13 +118,13 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{creation_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.creation_time set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{creation_time:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.creation_time set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.xp.before_death byte 1 run scoreboard players get (graves/show_grave_info/ao/xp/before_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.xp{before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp.before_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.xp{before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp.before_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.xp_before_death byte 1 run scoreboard players get (graves/show_grave_info/ao/xp/before_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{xp_before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp_before_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{xp_before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp_before_death set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.xp.after_death byte 1 run scoreboard players get (graves/show_grave_info/ao/xp/after_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.xp{after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp.after_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.ao.xp{after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp.after_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.xp_after_death byte 1 run scoreboard players get (graves/show_grave_info/ao/xp/after_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{xp_after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp_after_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{xp_after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.xp_after_death set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.ao.items byte 1 run scoreboard players get (graves/show_grave_info/ao/items) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.ao{items:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.ao.items set value "§c❌"
@@ -144,25 +144,25 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{owner:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.owner set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{owner:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.owner set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.location.xyz byte 1 run scoreboard players get (graves/show_grave_info/bo/location.xyz) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.location{xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location.xyz set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.location{xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location.xyz set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.location_xyz byte 1 run scoreboard players get (graves/show_grave_info/bo/location.xyz) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{location_xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location_xyz set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{location_xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location_xyz set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.location.dim byte 1 run scoreboard players get (graves/show_grave_info/bo/location.dim) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.location{dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location.dim set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.location{dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location.dim set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.location_dim byte 1 run scoreboard players get (graves/show_grave_info/bo/location.dim) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{location_dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location_dim set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{location_dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.location_dim set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.creation_time byte 1 run scoreboard players get (graves/show_grave_info/bo/creation_time) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{creation_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.creation_time set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{creation_time:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.creation_time set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.xp.before_death byte 1 run scoreboard players get (graves/show_grave_info/bo/xp/before_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.xp{before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp.before_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.xp{before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp.before_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.xp_before_death byte 1 run scoreboard players get (graves/show_grave_info/bo/xp/before_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{xp_before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp_before_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{xp_before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp_before_death set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.xp.after_death byte 1 run scoreboard players get (graves/show_grave_info/bo/xp/after_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.xp{after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp.after_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bo.xp{after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp.after_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.xp_after_death byte 1 run scoreboard players get (graves/show_grave_info/bo/xp/after_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{xp_after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp_after_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{xp_after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.xp_after_death set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.bo.items byte 1 run scoreboard players get (graves/show_grave_info/bo/items) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bo{items:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bo.items set value "§c❌"
@@ -190,13 +190,13 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{owner:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.owner set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{owner:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.owner set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.an.location.xyz byte 1 run scoreboard players get (graves/show_grave_info/an/location.xyz) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.location{xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location.xyz set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.location{xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location.xyz set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.an.location_xyz byte 1 run scoreboard players get (graves/show_grave_info/an/location.xyz) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{location_xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location_xyz set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{location_xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location_xyz set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.an.location.dim byte 1 run scoreboard players get (graves/show_grave_info/an/location.dim) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.location{dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location.dim set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.location{dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location.dim set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.an.location_dim byte 1 run scoreboard players get (graves/show_grave_info/an/location.dim) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{location_dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location_dim set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{location_dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.location_dim set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.an.despawn_time byte 1 run scoreboard players get (graves/show_grave_info/an/despawn_time) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{despawn_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.despawn_time set value "§c❌"
@@ -206,13 +206,13 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{creation_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.creation_time set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{creation_time:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.creation_time set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.an.xp.before_death byte 1 run scoreboard players get (graves/show_grave_info/an/xp/before_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.xp{before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp.before_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.xp{before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp.before_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.an.xp_before_death byte 1 run scoreboard players get (graves/show_grave_info/an/xp/before_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{xp_before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp_before_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{xp_before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp_before_death set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.an.xp.after_death byte 1 run scoreboard players get (graves/show_grave_info/an/xp/after_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.xp{after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp.after_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.an.xp{after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp.after_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.an.xp_after_death byte 1 run scoreboard players get (graves/show_grave_info/an/xp/after_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{xp_after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp_after_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.an{xp_after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.xp_after_death set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.an.items byte 1 run scoreboard players get (graves/show_grave_info/an/items) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.an{items:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.an.items set value "§c❌"
@@ -232,25 +232,25 @@ execute store result storage hygrave:common configs.value.graves.show_grave_info
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{owner:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.owner set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{owner:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.owner set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.location.xyz byte 1 run scoreboard players get (graves/show_grave_info/bn/location.xyz) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.location{xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location.xyz set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.location{xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location.xyz set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.location_xyz byte 1 run scoreboard players get (graves/show_grave_info/bn/location.xyz) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{location_xyz:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location_xyz set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{location_xyz:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location_xyz set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.location.dim byte 1 run scoreboard players get (graves/show_grave_info/bn/location.dim) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.location{dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location.dim set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.location{dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location.dim set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.location_dim byte 1 run scoreboard players get (graves/show_grave_info/bn/location.dim) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{location_dim:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location_dim set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{location_dim:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.location_dim set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.creation_time byte 1 run scoreboard players get (graves/show_grave_info/bn/creation_time) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{creation_time:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.creation_time set value "§c❌"
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{creation_time:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.creation_time set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.xp.before_death byte 1 run scoreboard players get (graves/show_grave_info/bn/xp/before_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.xp{before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp.before_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.xp{before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp.before_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.xp_before_death byte 1 run scoreboard players get (graves/show_grave_info/bn/xp/before_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{xp_before_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp_before_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{xp_before_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp_before_death set value "§a✔"
 
-execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.xp.after_death byte 1 run scoreboard players get (graves/show_grave_info/bn/xp/after_death) hygrave.config
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.xp{after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp.after_death set value "§c❌"
-execute if data storage hygrave:common configs.value.graves.show_grave_info.bn.xp{after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp.after_death set value "§a✔"
+execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.xp_after_death byte 1 run scoreboard players get (graves/show_grave_info/bn/xp/after_death) hygrave.config
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{xp_after_death:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp_after_death set value "§c❌"
+execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{xp_after_death:1b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.xp_after_death set value "§a✔"
 
 execute store result storage hygrave:common configs.value.graves.show_grave_info.bn.items byte 1 run scoreboard players get (graves/show_grave_info/bn/items) hygrave.config
 execute if data storage hygrave:common configs.value.graves.show_grave_info.bn{items:0b} run data modify storage hygrave:common configs.text.graves.show_grave_info.bn.items set value "§c❌"

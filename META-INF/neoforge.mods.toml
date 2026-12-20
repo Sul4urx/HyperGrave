@@ -1,4 +1,3 @@
-
 modLoader = "javafml"
 loaderVersion = "[1,)"
 license = "GPL-3.0"
@@ -6,7 +5,7 @@ showAsDataPack = true
 
 [[mods]]
 modId = "hygrave"
-version = "2.3.1"
+version = "2.4.0"
 displayName = "HyperGrave"
 description = "A very high-quality, customizable, sophisticated and simple-to-use grave mod"
 logoFile = "pack.png"
@@ -16,13 +15,13 @@ displayURL = "https://modrinth.com/datapack/hypergrave"
 [[dependencies.hygrave]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.2, 26.2.999999]"
+versionRange = "[1.21.6, 26.2.999999]"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.hygrave]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.2.0.77,)"
+versionRange = "[21,)"
 ordering = "NONE"
 side = "BOTH"

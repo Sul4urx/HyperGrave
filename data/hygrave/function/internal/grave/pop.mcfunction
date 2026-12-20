@@ -19,7 +19,6 @@ data modify storage hygrave:common players[-1].temp.owner set value 1b
 execute store result storage hygrave:common temp.mcargs.'database/players/lookup'.pid int 1 run scoreboard players get @p[tag=hygrave.temp.grave.interactor] hygrave.pid
 function hygrave:internal/database/players/lookup with storage hygrave:common temp.mcargs.'database/players/lookup'
 data modify storage hygrave:common players[-1].temp.interactor set value 1b
-data modify storage hygrave:common players[-1].temp.interactor set value 1b
 
 
 ## Check and apply requirements
