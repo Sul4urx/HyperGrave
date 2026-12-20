@@ -1,0 +1,27 @@
+modLoader = "lowcodefml"
+loaderVersion = "[40,)"
+license = "GPL-3.0"
+showAsDataPack = true
+
+[[mods]]
+modId = "hygrave"
+version = "2.4.0"
+displayName = "HyperGrave"
+description = "A very high-quality, customizable, sophisticated and simple-to-use grave mod"
+logoFile = "pack.png"
+authors = "Sul4ur"
+displayURL = "https://modrinth.com/datapack/hypergrave"
+
+[[dependencies.hygrave]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[26.3, 26.4.9999]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.hygrave]]
+modId = "forge"
+mandatory = true
+versionRange = "[51,)"
+ordering = "NONE"
+side = "BOTH"

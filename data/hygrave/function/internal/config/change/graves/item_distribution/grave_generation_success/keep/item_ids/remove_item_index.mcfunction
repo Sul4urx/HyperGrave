@@ -1,6 +1,19 @@
 #@> Executed from:
 #@>   function hygrave:internal/config/open_page/graves/item_distribution
 
+## Check index
+scoreboard players set .index_is_valid hygrave.temp_var 1
+$execute unless predicate {\
+  type: "minecraft:int_value_check",\
+  test: {min: 1},\
+  value: $(index)\
+} run scoreboard players set .index_is_valid hygrave.temp_var 0
+execute if score .index_is_valid hygrave.temp_var matches 0 run function hygrave:internal/helper/message/error {text: {\
+  "translate": "hygrave.change_config_message.item_distribution.grave_generation_success.keep.remove_item_index.fail.no_exist",\
+  "fallback": "§cThe list is either empty or index is out of range."\
+}}
+execute if score .index_is_valid hygrave.temp_var matches 0 run return run function hygrave:internal/config/open_page/graves/item_distribution
+
 ## Subtract 1 from index
 $scoreboard players set .index hygrave.temp_var $(index)
 scoreboard players remove .index hygrave.temp_var 1

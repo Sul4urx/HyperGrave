@@ -7,23 +7,20 @@
 tellraw @s ""
 
 ## Category: Slot Distribution
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.slot_distribution.",\
-    "fallback": "Graves §7/ §r§lSlot Distribution"\
-  }\
-]
+function hygrave:internal/config/tui/templates/category/level_2 {\
+  id: "graves.slot_distribution", parent_title: "Graves", title: "Slot Distribution",\
+  description: "The slots to remove, keep or take.\n\n§bℹ This config has a higher priority than the Graves / Item Distribution config."\
+}
 
 ## Slots
 tellraw @s [\
   {\
-    "translate": "hygrave.config.slot_distribution.slots",\
+    "translate": "hygrave.config.graves.slot_distribution.slots",\
     "fallback": "  Slots: ",\
     "hover_event": {\
       "action":"show_text",\
       "value": {\
-        "translate": "hygrave.config.slot_distribution.slots",\
+        "translate": "hygrave.config.graves.slot_distribution.slots",\
         "fallback": "The slot distribution if the player successfully generated a grave (i.e. had nessecary requirements to generate a grave). You can change the values of this config either the manual way (changing all values of the config at once) or the interactive way (toggling the operation of each slot by clicking). Use the §b✎§r icon to change it the manual way, and use the field below the config title to change it the interactive way.\n\nPossible operations for each slot (Interactive):\n  §7- (Default)§f: Ignores the item in this slot. The config Item Distribution will take care of this item instead.\n  §cR (Remove)§f: The item in this slot will be fully removed from the inventory.\n  §aK (Keep)§f: The item in this slot will be kept inside the player's inventory.\n  §eT (Take)§f: The item in this slot will be taken by the grave.\n\n§bℹ Operations §7Default§b and §eTake§b are similar, but different! For operation §7Default§b, the Item Distribution config is applied to the item, while this isn't true for the operation §eTake§b."\
       }\
     }\
@@ -33,7 +30,7 @@ tellraw @s [\
     "hover_event": {\
       "action": "show_text",\
       "value": {\
-        "translate": "hygrave.config_change_description.slot_distribution.slots",\
+        "translate": "hygrave.config_change_description.graves.slot_distribution.slots",\
         "fallback": "Click to change this config the manual way.\n\n§bℹ Format: §7{§6§oslot§r§7: §6§ooperation§r§7, §6§oslot§r§7: §6§ooperation§r§7, §8…§7}\n\n§6§oslot§r§f can be:\n§7- §ah1§7, §ah2§7, … , §ah9§7 → §fHotbar slots from left to right\n§7- §ait1§7, §ait2§7, … , §ait9§7 → §fInventory top row slots from left to right\n§7- §aim1§7, §aim2§7, … , §aim9§7 → §fInventory middle row slots from left to right\n§7- §aib1§7, §aib2§7, … , §aib9§7 → §fInventory bottom row slots from left to right\n§7- §aoffhand§7, §ahead§7, §achest§7, §alegs§7, §afeet§7 → §fOffhand and armor slots\n\n§6§ooperation§r§f can be:\n§7- §aremove§7 → §fRemove the item in the slot\n§7- §akeep§7 → §fKeep the item in the slot in the player's inventory\n§7- §atake§7 → §fTake the item in the slot from the player's inventory and put it in the grave\n§7- §adefault§7 (Default) → §fApply the config Item Distribution on the item in the slot.\n\n§7For example: {value:§a{h4: remove, h5: keep, head: keep, feet: default, ib2: take}§7} → Removes all items in the 4th hotbar slot, keeps items in helmet slot and 5th hotbar slot and takes items from inventory bottom 2nd slot. The config Item Distribution will handle the rest of the slots.\n§7{value:§a{}§7} → §fApplies operation §adefault§f to all items."\
       }\
     },\
@@ -60,7 +57,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it1",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it1",\
             "fallback": "Click to toggle the operation for the 1st slot of the inventory top row."\
           }\
         },\
@@ -81,7 +78,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it2",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it2",\
             "fallback": "Click to toggle the operation for the 2nd slot of the inventory top row."\
           }\
         },\
@@ -102,7 +99,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it3",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it3",\
             "fallback": "Click to toggle the operation for the 3rd slot of the inventory top row."\
           }\
         },\
@@ -123,7 +120,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it4",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it4",\
             "fallback": "Click to toggle the operation for the 4th slot of the inventory top row."\
           }\
         },\
@@ -144,7 +141,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it5",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it5",\
             "fallback": "Click to toggle the operation for the 5th slot of the inventory top row."\
           }\
         },\
@@ -165,7 +162,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it6",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it6",\
             "fallback": "Click to toggle the operation for the 6th slot of the inventory top row."\
           }\
         },\
@@ -186,7 +183,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it7",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it7",\
             "fallback": "Click to toggle the operation for the 7th slot of the inventory top row."\
           }\
         },\
@@ -207,7 +204,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it8",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it8",\
             "fallback": "Click to toggle the operation for the 8th slot of the inventory top row."\
           }\
         },\
@@ -228,7 +225,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.it9",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.it9",\
             "fallback": "Click to toggle the operation for the 9th slot of the inventory top row."\
           }\
         },\
@@ -249,7 +246,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.head",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.head",\
             "fallback": "Click to toggle the operation for the helmet slot."\
           }\
         },\
@@ -278,7 +275,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im1",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im1",\
             "fallback": "Click to toggle the operation for the 1th slot of the inventory middle row."\
           }\
         },\
@@ -299,7 +296,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im2",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im2",\
             "fallback": "Click to toggle the operation for the 2nd slot of the inventory middle row."\
           }\
         },\
@@ -320,7 +317,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im3",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im3",\
             "fallback": "Click to toggle the operation for the 3rd slot of the inventory middle row."\
           }\
         },\
@@ -341,7 +338,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im4",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im4",\
             "fallback": "Click to toggle the operation for the 4th slot of the inventory middle row."\
           }\
         },\
@@ -362,7 +359,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im5",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im5",\
             "fallback": "Click to toggle the operation for the 5th slot of the inventory middle row."\
           }\
         },\
@@ -383,7 +380,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im6",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im6",\
             "fallback": "Click to toggle the operation for the 6th slot of the inventory middle row."\
           }\
         },\
@@ -404,7 +401,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im7",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im7",\
             "fallback": "Click to toggle the operation for the 7th slot of the inventory middle row."\
           }\
         },\
@@ -425,7 +422,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im8",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im8",\
             "fallback": "Click to toggle the operation for the 8th slot of the inventory middle row."\
           }\
         },\
@@ -446,7 +443,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.im9",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.im9",\
             "fallback": "Click to toggle the operation for the 9th slot of the inventory middle row."\
           }\
         },\
@@ -467,7 +464,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.chest",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.chest",\
             "fallback": "Click to toggle the operation for the chestplate slot."\
           }\
         },\
@@ -496,7 +493,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib1",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib1",\
             "fallback": "Click to toggle the operation for the 1th slot of the inventory bottom row."\
           }\
         },\
@@ -517,7 +514,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib2",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib2",\
             "fallback": "Click to toggle the operation for the 2nd slot of the inventory bottom row."\
           }\
         },\
@@ -538,7 +535,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib3",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib3",\
             "fallback": "Click to toggle the operation for the 3rd slot of the inventory bottom row."\
           }\
         },\
@@ -559,7 +556,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib4",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib4",\
             "fallback": "Click to toggle the operation for the 4th slot of the inventory bottom row."\
           }\
         },\
@@ -580,7 +577,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib5",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib5",\
             "fallback": "Click to toggle the operation for the 5th slot of the inventory bottom row."\
           }\
         },\
@@ -601,7 +598,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib6",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib6",\
             "fallback": "Click to toggle the operation for the 6th slot of the inventory bottom row."\
           }\
         },\
@@ -622,7 +619,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib7",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib7",\
             "fallback": "Click to toggle the operation for the 7th slot of the inventory bottom row."\
           }\
         },\
@@ -643,7 +640,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib8",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib8",\
             "fallback": "Click to toggle the operation for the 8th slot of the inventory bottom row."\
           }\
         },\
@@ -664,7 +661,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.ib9",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.ib9",\
             "fallback": "Click to toggle the operation for the 9th slot of the inventory bottom row."\
           }\
         },\
@@ -685,7 +682,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.legs",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.legs",\
             "fallback": "Click to toggle the operation for the leggings slot."\
           }\
         },\
@@ -714,7 +711,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.offhand",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.offhand",\
             "fallback": "Click to toggle the operation for the offhand slot."\
           }\
         },\
@@ -735,7 +732,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h1",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h1",\
             "fallback": "Click to toggle the operation for the 1th slot of the hotbar."\
           }\
         },\
@@ -756,7 +753,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h2",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h2",\
             "fallback": "Click to toggle the operation for the 2nd slot of the hotbar."\
           }\
         },\
@@ -777,7 +774,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h3",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h3",\
             "fallback": "Click to toggle the operation for the 3rd slot of the hotbar."\
           }\
         },\
@@ -798,7 +795,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h4",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h4",\
             "fallback": "Click to toggle the operation for the 4th slot of the hotbar."\
           }\
         },\
@@ -819,7 +816,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h5",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h5",\
             "fallback": "Click to toggle the operation for the 5th slot of the hotbar."\
           }\
         },\
@@ -840,7 +837,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h6",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h6",\
             "fallback": "Click to toggle the operation for the 6th slot of the hotbar."\
           }\
         },\
@@ -861,7 +858,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h7",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h7",\
             "fallback": "Click to toggle the operation for the 7th slot of the hotbar."\
           }\
         },\
@@ -882,7 +879,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h8",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h8",\
             "fallback": "Click to toggle the operation for the 8th slot of the hotbar."\
           }\
         },\
@@ -903,7 +900,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.h9",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.h9",\
             "fallback": "Click to toggle the operation for the 9th slot of the hotbar."\
           }\
         },\
@@ -924,7 +921,7 @@ tellraw @s [\
         "hover_event": {\
           "action": "show_text",\
           "value": {\
-            "translate": "hygrave.config_toggle_description.slot_distribution.slot_button.feet",\
+            "translate": "hygrave.config_toggle_description.graves.slot_distribution.slot_button.feet",\
             "fallback": "Click to toggle the operation for the boots slot."\
           }\
         },\
@@ -941,40 +938,6 @@ tellraw @s [\
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.graves",\
-            "fallback": "Click to go back to page 'Graves'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'graves/slot_distribution'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "graves", page_path: "graves/slot_distribution"}
 
 tellraw @s ""
