@@ -5,282 +5,79 @@
 tellraw @s ""
 
 ## Category: Grave Model
-tellraw @s [\
-  "",\
-  {\
-    "translate": "hygrave.config_category.grave_model",\
-    "fallback": "Grave Appearance §7/ §r§lGrave Model"\
-  }\
-]
+function hygrave:internal/config/tui/templates/category/level_2_without_desc {\
+  id: "grave_appearance.grave_model", parent_title: "Grave Appearance", title: "Grave Model" \
+}
 
 ## Player Head
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.player_head",\
-    "fallback": "  Player Head: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.player_head",\
-        "fallback": "The model of the player head part of a grave."\
-      }\
-    }\
-  },\
-  {\
-    "text": "§7[§b⏷§7]",\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_expand_secion_description",\
-        "fallback": "Click to expand this section. This will collapse all other sections."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/grave_model/player_head_expanded'}"\
-    }\
-  }\
-]
-
+function hygrave:internal/config/tui/templates/collapsed_group {\
+  id: "grave_appearance.grave_model.player_head",\
+  path: "grave_appearance/grave_model/player_head",\
+  indent: "  ", title: "Player Head",\
+  description: "The model of the player head part of the grave."\
+}
 
 ## Decoration 1
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.decoration_1",\
-    "fallback": "  Decoration 1: "\
-  },\
-  {\
-    "text": "§7[§b⏷§7]",\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_expand_secion_description",\
-        "fallback": "Click to expand this section. This will collapse all other sections."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/grave_model/decoration_1_expanded'}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/collapsed_group {\
+  id: "grave_appearance.grave_model.decoration_1",\
+  path: "grave_appearance/grave_model/decoration_1",\
+  indent: "  ", title: "Decoration 1",\
+  description: "The model of decoration 1."\
+}
 
 ## Decoration 2
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.decoration_2",\
-    "fallback": "  Decoration 2: "\
-  },\
-  {\
-    "text": "§7[§b⏷§7]",\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_expand_secion_description",\
-        "fallback": "Click to expand this section. This will collapse all other sections."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/grave_model/decoration_2_expanded'}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/collapsed_group {\
+  id: "grave_appearance.grave_model.decoration_2",\
+  path: "grave_appearance/grave_model/decoration_2",\
+  indent: "  ", title: "Decoration 2",\
+  description: "The model of decoration 2."\
+}
 
 ## ICD Item
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item",\
-    "fallback": "  ICD Item: "\
-  }\
-]
+function hygrave:internal/config/tui/templates/group {\
+  id: "grave_appearance.grave_model.icd_item",\
+  indent: "  ", title: "ICD Item",\
+  description: "The model of the ICD item.\n\n§bℹ If you don't know what ICD is, refer to the in-game help menu for more information (Use §3/trigger hygrave.help§b)."\
+}
 
 
 ##> Render
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item.render",\
-    "fallback": "    Render: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.icd_item.render",\
-        "fallback": "Whether the ICD item should render at all (when ICD is not activated).\n\n§8Default: ❌"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.grave_appearance.grave_model.icd_item.render",\
-        "storage": "hygrave:common",\
-        "interpret": true\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.toggle",\
-        "fallback": "Click to toggle the config's value."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/toggle/grave_appearance/grave_model/icd_item/render"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/enum {\
+  id: "grave_appearance.grave_model.icd_item.render",\
+  path: "grave_appearance/grave_model/icd_item/render",\
+  indent: "    ", title: "Render",\
+  description: "Whether the ICD item should render at all (when ICD is not activated)."\
+}
 
 ##> Render (ICD)
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item.render_icd",\
-    "fallback": "    Render (ICD): ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.icd_item.render_icd",\
-        "fallback": "Whether the ICD Item should render at all (when ICD is activated).\n\n§8Default: ✔"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.grave_appearance.grave_model.icd_item.render_icd",\
-        "storage": "hygrave:common",\
-        "interpret": true\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.toggle",\
-        "fallback": "Click to toggle the config's value."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/toggle/grave_appearance/grave_model/icd_item/render_icd"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/enum {\
+  id: "grave_appearance.grave_model.icd_item.render_icd",\
+  path: "grave_appearance/grave_model/icd_item/render_icd",\
+  indent: "    ", title: "Render (ICD)",\
+  description: "Whether the ICD item should render at all (when ICD is activated)."\
+}
 
 ##> Position
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item.position",\
-    "fallback": "    Position: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.icd_item.position",\
-        "fallback": "The position of the ICD Item. Can be one of the following values:\n\n§7• §bHorizontal Floating\n§7• §bHorizontal Slightly Floating\n§7• §bHorizontal Very Slightly Floating\n§7• §bHorizontal Sitting\n§7• §bVertical Floating\n§7• §bVertical Slightly Floating\n§7• §bVertical Very Slightly Floating\n§7• §bVertical Attached\n\n§8Default: Vertical Floating"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.grave_appearance.grave_model.icd_item.position",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.toggle",\
-        "fallback": "Click to toggle the config's value."\
-      }\
-    },\
-    "click_event": {\
-      "action": "run_command",\
-      "command": "/function hygrave:internal/config/toggle/grave_appearance/grave_model/icd_item/position"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/enum {\
+  id: "grave_appearance.grave_model.icd_item.position",\
+  path: "grave_appearance/grave_model/icd_item/position",\
+  indent: "    ", title: "Position",\
+  description: "The position of the ICD Item. Can be one of the following values:\n\n§7• §bHorizontal Floating\n§7• §bHorizontal Slightly Floating\n§7• §bHorizontal Very Slightly Floating\n§7• §bHorizontal Sitting\n§7• §bVertical Floating\n§7• §bVertical Slightly Floating\n§7• §bVertical Very Slightly Floating\n§7• §bVertical Attached"\
+}
 
 ##> Rotation Speed
-tellraw @s [\
-  {\
-    "translate": "hygrave.config.grave_model.icd_item.rotation_speed",\
-    "fallback": "    Rotation Speed: ",\
-    "hover_event": {\
-      "action":"show_text",\
-      "value": {\
-        "translate": "hygrave.config_description.grave_model.icd_item.rotation_speed",\
-        "fallback": "The rotation speed of the ICD item in degrees per second. If positive, the ICD item will rotate clockwise, otherwise it will rotate counter-clockwise.\n\n§eℹ To prevent the ICD item from rotating, set the value to 0.\n\n§8Default: -60"\
-      }\
-    }\
-  },\
-  {\
-    "translate": "§7[%s§7]",\
-    "with": [\
-      {\
-        "nbt": "configs.text.grave_appearance.grave_model.icd_item.rotation_speed",\
-        "storage": "hygrave:common",\
-        "interpret": true,\
-        "color": "aqua"\
-      }\
-    ],\
-    "hover_event": {\
-      "action": "show_text",\
-      "value": {\
-        "translate": "hygrave.config_change_description.replace_value",\
-        "fallback": "Click to change the config's value. \nReplace §o?§r with the value you want to change the config to."\
-      }\
-    },\
-    "click_event": {\
-      "action": "suggest_command",\
-      "command": "/function hygrave:internal/config/change/grave_appearance/grave_model/icd_item/rotation_speed {value: ?}"\
-    }\
-  }\
-]
+function hygrave:internal/config/tui/templates/value {\
+  id: "grave_appearance.grave_model.icd_item.rotation_speed",\
+  path: "grave_appearance/grave_model/icd_item/rotation_speed",\
+  indent: "    ", title: "Rotation Speed",\
+  description: "The rotation speed of the ICD item in degrees per second. If positive, the ICD item will rotate clockwise, otherwise it will rotate counter-clockwise.\n\n§eℹ To prevent the ICD item from rotating, set the value to 0."\
+}
 
 ##
 tellraw @s ""
 
 ## Config page menu
-tellraw @s [\
-  {\
-    "translate": "§7[%s§7|%s§7]",\
-    "with": [\
-      {\
-        "text": "§c< Back ",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_go_back_description.grave_appearance",\
-            "fallback": "Click to go back to page 'Grave Style & Appearance'.",\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance'}"\
-        }\
-      },\
-      {\
-        "text": " §b🔃 Refresh",\
-        "hover_event": {\
-          "action": "show_text",\
-          "value": {\
-            "translate": "hygrave.config_refresh_sub_page_description",\
-            "fallback": "Click to refresh this sub-page."\
-          }\
-        },\
-        "click_event": {\
-          "action": "run_command",\
-          "command": "/function hygrave:internal/config/open_page_with_sound/click_sound {page: 'grave_appearance/grave_model/icd_item_expanded'}"\
-        }\
-      }\
-    ]\
-  }\
-]
+function hygrave:internal/config/tui/templates/menu {parent_page_path: "grave_appearance", page_path: "grave_appearance/grave_model/icd_item_expanded"}
 
 ##
 tellraw @s ""
